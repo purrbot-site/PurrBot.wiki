@@ -12,4 +12,4 @@ The bot is on more than 300 Guilds and is even used in the discord of nekos.life
 * [[Setup]]
   * [[Changing prefix|Setup#changing-prefix]]
   * [[Setup a welcome-channel|Setup#setup-a-welcome-channel]]
-* [[Issues and PRs]]
+* [[Used libraries and sites]]
