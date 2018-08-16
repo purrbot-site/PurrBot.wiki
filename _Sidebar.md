@@ -1,0 +1,10 @@
+## Pages
+* [[Commands]]
+  * [[Fun|Commands#fun]]
+  * [[Info|Commands#info]]
+  * [[NSFW|Commands#nsfw]]
+  * [[Server|Commands#server]]
+* [[Setup]]
+  * [[Changing prefix|Setup#changing-prefix]]
+  * [[Setup a welcome-channel|Setup#setup-a-welcome-channel]]
+* [[Used libraries and sites]]
