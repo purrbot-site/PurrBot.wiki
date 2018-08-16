@@ -126,8 +126,7 @@ Use `-here` to send the invite to the channel, where the command is used.
 ### `Quote`
 **Permission**: `none`  
 **Arguments**:
-* `<MessageID>`
-* `<#Channel>`
+* `<MessageID> <#Channel>`
 
 Quote a message from a user.
 
