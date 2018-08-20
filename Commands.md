@@ -9,6 +9,7 @@ Any appearance of `...` in arguments means, that you can have multiple args ther
 
 # Fun
 * [[Cuddle|Commands#cuddle]]
+* [[Fakegit|Command#fakegit]]
 * [[Hug|Commands#hug]]
 * [[Kiss|Commands#kiss]]
 * [[Kitsune|Commands#kitsune]]
@@ -35,6 +36,7 @@ Any appearance of `...` in arguments means, that you can have multiple args ther
 * [[Prefix|Commands#prefix]]
 * [[Welcome|Commands#welcome]]
 
+----
 ### `Cuddle`
 **Permission**: `none`  
 **Arguments**:
@@ -42,6 +44,14 @@ Any appearance of `...` in arguments means, that you can have multiple args ther
 
 Cuddles the mentioned user(s) with a mention and a gif.
 
+----
+### `Fakegit`
+**Permission**: `none`  
+**Alias**: `git`
+
+Creates a fake GitHub-message using https://whatthegit.com
+
+----
 ### `Hug`
 **Permission**: `none`  
 **Arguments**:
@@ -49,6 +59,7 @@ Cuddles the mentioned user(s) with a mention and a gif.
 
 Hugs the mentioned user(s) with a mention and a gif.
 
+----
 ### `Kiss`
 **Permission**: `none`  
 **Arguments**:
@@ -56,11 +67,14 @@ Hugs the mentioned user(s) with a mention and a gif.
 
 Kisses the mentioned user(s) with a mention and a gif.
 
+----
 ### `Kitsune`
 **Permission**: `none`  
-**Alias**: `foxgirl`  
+**Alias**: `foxgirl`
+
 Gives a random image of a kitsune (foxgirl).
 
+----
 ### `Neko`
 **Permission**: `none`  
 **Alias**: `catgirl`  
@@ -71,6 +85,7 @@ Gives a random image of a kitsune (foxgirl).
 Gives a random image of a neko (catgirl).  
 Use `-gif` to get a gif-image and `-slide` to create a slideshow with 30 images (both args can be combined).
 
+----
 ### `Pat`
 **Permission**: `none`  
 **Arguments**:
@@ -78,6 +93,7 @@ Use `-gif` to get a gif-image and `-slide` to create a slideshow with 30 images 
 
 Pats the mentioned user(s) with a mention and a gif.
 
+----
 ### `Slap`
 **Permission**: `none`  
 **Arguments**:
@@ -85,6 +101,7 @@ Pats the mentioned user(s) with a mention and a gif.
 
 Slaps the mentioned user(s) with a mention and a gif.
 
+----
 ### `Tickle`
 **Permission**: `none`  
 **Arguments**:
@@ -92,6 +109,7 @@ Slaps the mentioned user(s) with a mention and a gif.
 
 Tickles the mentioned user(s) with a mention and a gif.
 
+----
 ### `Emote`
 **Permission**: `none`  
 **Arguments**:
@@ -99,6 +117,7 @@ Tickles the mentioned user(s) with a mention and a gif.
 
 Provides info about a emote (custom emoji).
 
+----
 ### `Help`
 **Permission**: `none`  
 **Arguments**:
@@ -107,6 +126,7 @@ Provides info about a emote (custom emoji).
 Lists all available commands.  
 Mention a command after the command, to get detailed info of the command.
 
+----
 ### `Info`
 **Permission**: `none`  
 **Arguments**:
@@ -115,6 +135,7 @@ Mention a command after the command, to get detailed info of the command.
 Sends you general info about the bot in a DM.  
 Use `-here` to send the info to the channel, where the command is used.
 
+----
 ### `Invite`
 **Permission**: `none`  
 **Arguments**:
@@ -123,6 +144,7 @@ Use `-here` to send the info to the channel, where the command is used.
 Get the invite-link in a DM.  
 Use `-here` to send the invite to the channel, where the command is used.
 
+----
 ### `Quote`
 **Permission**: `none`  
 **Arguments**:
@@ -130,17 +152,20 @@ Use `-here` to send the invite to the channel, where the command is used.
 
 Quote a message from a user.
 
+----
 ### `Server`
 **Permission**: `none`  
 
 Get general info about the guild/server you're online.
 
+----
 ### `Stats`
 **Permission**: `none`  
 **Alias**: `stat`
 
 Get statistics about the bot (guilds, uptime, etc.).
 
+----
 ### `User`
 **Permission**: `none`  
 **Arguments**:
@@ -149,6 +174,7 @@ Get statistics about the bot (guilds, uptime, etc.).
 Get some information about yourself.  
 Mention a user, to get info about him.
 
+----
 ### `Lesbian`
 **Permission**: `none`  
 **Alias**: `les`  
@@ -157,6 +183,7 @@ Mention a user, to get info about him.
 
 Gives a random gif of lesbians.
 
+----
 ### `Lewd`
 **Permission**: `none`  
 **Arguments**:
@@ -168,6 +195,7 @@ Gives a random gif of lesbians.
 Gives a random image of a lewd (nsfw) neko.  
 Use `-gif` to get a gif-image and `-slide` to create a slideshow with 30 images (both args can be combined).
 
+----
 ### `Prefix`
 **Permission**: `MANAGE_SERVER`  
 **Arguments**:
@@ -178,6 +206,7 @@ Gives the used command-prefix of the guild.
 `set <prefix>` changes the prefix to the provided one.  
 `reset` resets it to the default one (`.`).
 
+----
 ### `Welcome`
 **Permission**: `MANAGE_SERVER`  
 **Arguments**:
