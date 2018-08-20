@@ -1,4 +1,5 @@
 ## Pages
+* [[Main|Home]]
 * [[Commands]]
   * [[Fun|Commands#fun]]
   * [[Info|Commands#info]]
