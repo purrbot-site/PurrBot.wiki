@@ -1,14 +1,17 @@
-This page provides info on how to setup certain things.
+# Notes
+This page provides info on how to setup certain things.  
+Please replace `{p}` in the commands with the actually used command-prefixes of your guild.  
+You can find out what command-prefix your guild has, by simply mentioning the bot.
 
 # changing prefix
 Changing a prefix is pretty easy.  
 You first need to make sure, that you're actually the guild-owner, or at least have the `MANAGE_SERVER` permission.
 
-To change the prefix, just type `{prefix}prefix set <new prefix>`, where `{prefix}` is the current prefix that is used (The default one is `.`) and `<new prefix>` is any string, that you provide.  
-I personally recommend to change it to a symbol, that can be easily used on mobile...  
-If you want to reset the prefix back to the default one, just run `{prefix}prefix reset` where (again) `{prefix}` is your custom set prefix.
+To change the prefix, just type `{p}prefix set <new prefix>`, where `<new prefix>` is any string, that you provide.  
+I personally recommend to change it to a symbol, that can be easily used on mobile.  
+If you want to reset the prefix back to the default one, just run `{p}prefix reset`.
 
-If you for some reason aren't able to reset the prefix, you can do a *hard reset* by kicking the bot and re-inviting it. Note that this action will also reset the other data, like the welcome channel.
+If you for some reason aren't able to reset the prefix, you can do a *hard reset* by kicking the bot and re-inviting it to your guild. Note that this action will also reset the other data, like the welcome channel.
 
 # setup a welcome-channel
 The welcome-channel is an easy way to have a channel, where \*Purr* greets the joining users with a message and an image.
@@ -24,12 +27,12 @@ Setting up the channel is fairly easy. First you have to make sure, that the fol
 
 To setup the channel, copy the id of the channel, by rightlicking it (holding on it on mobile) and choose "Copy ID".  
 Then run the command `{p}welcome set <channelID> [Image]`. Replace `<channelID>` with the copied id.  
-You can optionally add a image-type at the end to change the visible image.  
+You can optionally add an image-type at the end to change the visible image.  
 A list of all available images can be found by just running `{p}welcome` or by checking the #available-images channel on the [official discord](https://discord.gg/NB7AFqn).
 
-After you set the channel, you can also change the font-color with `{p}welcome color <color>`  
-`<color>` can be either `hex:#rrggbb` or `rgb:r,g,b`. The default color is `hex:#ffffff` (Note that the # is optional. The bot would auto-add it, if it doesn't exist)
+After you set the channel, you can also change the font-colour with `{p}welcome color <color>`  
+`<color>` can be either `hex:#rrggbb` or `rgb:r,g,b`. The default color is `hex:#ffffff` (Note that the # is optional. The bot would auto-add it if it doesn't exist)
 
 Notes:  
-In case of when the bot have write message permission, but not attach files-permission, does \*Purr* only send the message without any image attached.  
+In case of when the bot has write message permission, but not attach files-permission, does \*Purr* only send the message without any image attached.  
 \*Purr* also ignores any joining bot.
