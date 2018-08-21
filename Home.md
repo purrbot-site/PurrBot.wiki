@@ -14,3 +14,4 @@ Welcome to the wiki of **\*Purr\***!
   * [[Changing prefix|Setup#changing-prefix]]
   * [[Setup a welcome-channel|Setup#setup-a-welcome-channel]]
 * [[Used libraries and sites]]
+* [[Welcome-images]]
