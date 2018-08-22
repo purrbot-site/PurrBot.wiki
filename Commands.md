@@ -9,7 +9,7 @@ Any appearance of `...` in arguments means, that you can have multiple args ther
 
 # Fun
 * [[Cuddle|Commands#cuddle]]
-* [[Fakegit|Command#fakegit]]
+* [[Fakegit|Commands#fakegit]]
 * [[Hug|Commands#hug]]
 * [[Kiss|Commands#kiss]]
 * [[Kitsune|Commands#kitsune]]
