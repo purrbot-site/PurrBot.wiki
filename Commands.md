@@ -49,7 +49,7 @@ Cuddles the mentioned user(s) with a mention and a gif.
 **Permission**: `none`  
 **Alias**: `git`
 
-Creates a fake GitHub-message using https://whatthegit.com
+Creates a fake GitHub-message using https://whatthecommit.com
 
 ----
 ### `Hug`
