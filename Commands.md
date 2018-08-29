@@ -225,5 +225,5 @@ Gives the used command-prefix of the guild.
 Shows the currently set welcome-channel.  
 `color <color>` changes the font-color, where `<color>` can be `hex:#rrggbb` or `rgb:r,g,b`.  
 `set <channelID> [image]` sets the welcome-channel and optional the image-type.  
-`resets` removes the welcome-channel.
+`resets` removes the welcome-channel.  
 `test <image> [color]` creates a image with the provided image and optional color in the channel.
