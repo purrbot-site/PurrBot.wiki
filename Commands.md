@@ -33,6 +33,7 @@ Any appearance of `...` in arguments means, that you can have multiple args ther
 * [[Lewd|Commands#lewd]]
 
 # Server
+* [[Debug|Commands#debug]]
 * [[Prefix|Commands#prefix]]
 * [[Welcome|Commands#welcome]]
 
@@ -194,6 +195,12 @@ Gives a random gif of lesbians.
 
 Gives a random image of a lewd (nsfw) neko.  
 Use `-gif` to get a gif-image and `-slide` to create a slideshow with 30 images (both args can be combined).
+
+----
+### `Debug`
+**Permission**: `MANAGE_SERVER`  
+
+Creates a debug-file on [debug.scarsz.me](https://debug.scarsz.me) with all required info.
 
 ----
 ### `Prefix`
