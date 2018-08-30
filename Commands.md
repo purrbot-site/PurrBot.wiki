@@ -29,6 +29,7 @@ Any appearance of `...` in arguments means, that you can have multiple args ther
 * [[User|Commands#user]]
 
 # NSFW
+* [[Fuck|Commands#fuck]]
 * [[Lesbian|Commands#lesbian]]
 * [[Lewd|Commands#lewd]]
 
@@ -174,6 +175,18 @@ Get statistics about the bot (guilds, uptime, etc.).
 
 Get some information about yourself.  
 Mention a user, to get info about him.
+
+----
+### `Fuck`
+**Permission**: `none`  
+**Alias**: `sex`  
+**Arguments**:
+* `<@user>`
+
+**Note**: This command can only be used in NSFW-labeled channels!
+
+Sends a request to the mentioned user, to have sex with him/her.  
+The user can then accept it with `>accept` or just let it expire after a minute.
 
 ----
 ### `Lesbian`
