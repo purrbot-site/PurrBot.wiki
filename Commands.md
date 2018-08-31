@@ -235,6 +235,10 @@ Gives the used command-prefix of the guild.
 * `[reset]`
 * `[test <image> [color]]`
 
+**Note**: The bot won't create a welcome-image if:
+* It doesn't have perms to attach files or
+* The joined user is a bot.
+
 Shows the currently set welcome-channel.  
 `color <color>` changes the font-color, where `<color>` can be `hex:#rrggbb` or `rgb:r,g,b`.  
 `set <channelID> [image]` sets the welcome-channel and optional the image-type.  
