@@ -19,16 +19,17 @@ The welcome-channel is an easy way to have a channel, where \*Purr* greets the j
 Setting up the channel is fairly easy. First you have to make sure, that the following requirements are met:
 
 **For you**:
-* You have the `MANAGE_SERVER` permission in discord.
+* You have the `MANAGE_SERVER` permission in discord or are the Owner of it.
 * You have developer-mode enabled in your settings.
 
 **For the bot**:
 * The bot has send message and attach files permission in the channel, where she should welcome the users.
 
+**Other note**: The bot won't trigger on joins of other bots. It will only send a message when a user joins.  
 To setup the channel, copy the id of the channel, by rightlicking it (holding on it on mobile) and choose "Copy ID".  
 Then run the command `{p}welcome set <channelID> [Image]`. Replace `<channelID>` with the copied id.  
 You can optionally add an image-type at the end to change the visible image.  
-A list of all available images can be found by just running `{p}welcome` or by checking the #available-images channel on the [official discord](https://discord.gg/NB7AFqn).
+A list of all available images can be found [[here|Welcome Images]].
 
 After you set the channel, you can also change the font-colour with `{p}welcome color <color>`  
 `<color>` can be either `hex:#rrggbb` or `rgb:r,g,b`. The default color is `hex:#ffffff` (Note that the # is optional. The bot would auto-add it if it doesn't exist)
