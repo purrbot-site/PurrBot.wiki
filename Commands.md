@@ -57,7 +57,7 @@ Creates a fake GitHub-message using https://whatthecommit.com
 ### `Hug`
 **Permission**: `none`  
 **Arguments**:
-* `<@mention> ...`
+* `<@user> ...`
 
 Hugs the mentioned user(s) with a gif.
 
@@ -65,7 +65,7 @@ Hugs the mentioned user(s) with a gif.
 ### `Kiss`
 **Permission**: `none`  
 **Arguments**:
-* `<@mention> ...`
+* `<@user> ...`
 
 Kisses the mentioned user(s) with a gif.
 
@@ -91,7 +91,7 @@ Use `-gif` to get a gif-image and `-slide` to create a slideshow with 30 images 
 ### `Pat`
 **Permission**: `none`  
 **Arguments**:
-* `<@mention> ...`
+* `<@user> ...`
 
 Pats the mentioned user(s) with a gif.
 
@@ -99,7 +99,7 @@ Pats the mentioned user(s) with a gif.
 ### `Slap`
 **Permission**: `none`  
 **Arguments**:
-* `<@mention> ...`
+* `<@user> ...`
 
 Slaps the mentioned user(s) with a gif.
 
@@ -107,7 +107,7 @@ Slaps the mentioned user(s) with a gif.
 ### `Tickle`
 **Permission**: `none`  
 **Arguments**:
-* `<@mention> ...`
+* `<@user> ...`
 
 Tickles the mentioned user(s) with a gif.
 
@@ -115,7 +115,7 @@ Tickles the mentioned user(s) with a gif.
 ### `Emote`
 **Permission**: `none`  
 **Arguments**:
-* `<:emote:> ...`
+* `<:emote:>`
 
 Provides info about a emote (custom emoji).
 
@@ -150,7 +150,8 @@ Use `-here` to send the invite to the channel, where the command is used.
 ### `Quote`
 **Permission**: `none`  
 **Arguments**:
-* `<MessageID> <#Channel>`
+* `<MessageID>`
+* `<#Channel>`
 
 Quote a message from a user.
 
@@ -171,7 +172,7 @@ Get statistics about the bot (guilds, uptime, etc.).
 ### `User`
 **Permission**: `none`  
 **Arguments**:
-* `[@mention]`
+* `[@user]`
 
 Get some information about yourself.  
 Mention a user, to get info about him.
