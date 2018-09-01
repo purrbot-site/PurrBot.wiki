@@ -59,7 +59,7 @@ Creates a fake GitHub-message using https://whatthecommit.com
 **Arguments**:
 * `<@mention> ...`
 
-Hugs the mentioned user(s) with a mention and a gif.
+Hugs the mentioned user(s) with a gif.
 
 ----
 ### `Kiss`
@@ -67,7 +67,7 @@ Hugs the mentioned user(s) with a mention and a gif.
 **Arguments**:
 * `<@mention> ...`
 
-Kisses the mentioned user(s) with a mention and a gif.
+Kisses the mentioned user(s) with a gif.
 
 ----
 ### `Kitsune`
@@ -93,7 +93,7 @@ Use `-gif` to get a gif-image and `-slide` to create a slideshow with 30 images 
 **Arguments**:
 * `<@mention> ...`
 
-Pats the mentioned user(s) with a mention and a gif.
+Pats the mentioned user(s) with a gif.
 
 ----
 ### `Slap`
@@ -101,7 +101,7 @@ Pats the mentioned user(s) with a mention and a gif.
 **Arguments**:
 * `<@mention> ...`
 
-Slaps the mentioned user(s) with a mention and a gif.
+Slaps the mentioned user(s) with a gif.
 
 ----
 ### `Tickle`
@@ -109,7 +109,7 @@ Slaps the mentioned user(s) with a mention and a gif.
 **Arguments**:
 * `<@mention> ...`
 
-Tickles the mentioned user(s) with a mention and a gif.
+Tickles the mentioned user(s) with a gif.
 
 ----
 ### `Emote`
