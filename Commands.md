@@ -231,17 +231,18 @@ Gives the used command-prefix of the guild.
 ### `Welcome`
 **Permission**: `MANAGE_SERVER`  
 **Arguments**:
-* `[color <color>]`
-* `[set <channelID> [image]]`
-* `[reset]`
-* `[test <image> [color]]`
+* `[channel set <#channel>]`
+* `[channel reset]`
+* `[color set <color>]`
+* `[color reset]`
+* `[image set <image>]`
+* `[image reset]`
 
 **Note**: The bot won't create a welcome-image if:
 * It doesn't have perms to attach files or
 * The joined user is a bot.
 
-Shows the currently set welcome-channel.  
-`color <color>` changes the font-color, where `<color>` can be `hex:#rrggbb` or `rgb:r,g,b`.  
-`set <channelID> [image]` sets the welcome-channel and optional the image-type.  
-`resets` removes the welcome-channel.  
-`test <image> [color]` creates a image with the provided image and optional color in the channel.
+Now arguments will show the current settings for the welcome-channel.  
+`channel set <#channel>` sets the welcome channel to `<#channel>` while `channel reset` removes it.  
+`color set <color>` changes the font-color. It can be either `rgb:r,g,b` or `hex:#rrggbb`. `color reset` resets it to `hex:#ffffff` (white).  
+`image set <image>` changes the image to `<image>`. `image reset` resets it to [[purr|Welcome-images#purr]].
