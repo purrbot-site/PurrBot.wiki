@@ -27,13 +27,15 @@ Setting up the channel is fairly easy. First you have to make sure, that the fol
 
 **Other note**: The bot won't trigger on joins of other bots. It will only send a message when a user joins.  
 To setup the channel, copy the id of the channel, by rightlicking it (holding on it on mobile) and choose "Copy ID".  
-Then run the command `{p}welcome set <channelID> [Image]`. Replace `<channelID>` with the copied id.  
-You can optionally add an image-type at the end to change the visible image.  
-A list of all available images can be found [[here|Welcome Images]].
+Then run the command `{p}welcome channel set <channelID>`. Replace `<channelID>` with the copied id.
 
-After you set the channel, you can also change the font-colour with `{p}welcome color <color>`  
-`<color>` can be either `hex:#rrggbb` or `rgb:r,g,b`. The default color is `hex:#ffffff` (Note that the # is optional. The bot would auto-add it if it doesn't exist)
+You can change the image, that is shown with `{p}welcome image set <image>`  
+`<image>` can be any of the images, that you can find [[here|Welcome Images]].
+
+It's also possible to change the font-color.  
+The command is `{p}welcome color set <color>` where `<color>` can be either be a rgb or a hex-value.  
+You have to prefix the color with either `rgb:` or `hex:`.  
+Example: For the text color red can I either use `rgb:255,0,0` or `hex:#ff0000`.
 
 Notes:  
-In case of when the bot has write message permission, but not attach files-permission, does \*Purr* only send the message without any image attached.  
-\*Purr* also ignores any joining bot.
+In case of when the bot has write message permission, but not attach files-permission, does \*Purr* only send the message without any image attached.
