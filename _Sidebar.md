@@ -8,5 +8,5 @@
 * [[Setup]]
   * [[Changing prefix|Setup#changing-prefix]]
   * [[Setup a welcome-channel|Setup#setup-a-welcome-channel]]
-* [[Used libraries and sites]]
+* [[Credits]]
 * [[Welcome-Images]]
