@@ -18,13 +18,18 @@ Any appearance of `...` in arguments means, that you can have multiple args ther
 * [[Slap|Commands#slap]]
 * [[Tickle|Commands#tickle]]
 
+# Guild
+* [[Debug|Commands#debug]]
+* [[Prefix|Commands#prefix]]
+* [[Welcome|Commands#welcome]]
+
 # Info
 * [[Emote|Commands#emote]]
+* [[Guild|Commands#guild]]
 * [[Help|Commands#help]]
 * [[Info|Commands#info-1]]
 * [[Invite|Commands#invite]]
 * [[Quote|Commands#quote]]
-* [[Server|Commands#server]]
 * [[Stats|Commands#stats]]
 * [[User|Commands#user]]
 
@@ -33,18 +38,13 @@ Any appearance of `...` in arguments means, that you can have multiple args ther
 * [[Lesbian|Commands#lesbian]]
 * [[Lewd|Commands#lewd]]
 
-# Server
-* [[Debug|Commands#debug]]
-* [[Prefix|Commands#prefix]]
-* [[Welcome|Commands#welcome]]
-
 ----
 ### `Cuddle`
 **Permission**: `none`  
 **Arguments**:
 * `<@mention> ...`
 
-Cuddles the mentioned user(s) with a mention and a gif.
+Cuddles the mentioned user(s) with a gif.
 
 ----
 ### `Fakegit`
@@ -120,6 +120,13 @@ Tickles the mentioned user(s) with a gif.
 Provides info about a emote (custom emoji).
 
 ----
+### `Guild`
+**Permission**: `none`  
+**Alias**: `server`
+
+Get general info about the guild/server you're online.
+
+----
 ### `Help`
 **Permission**: `none`  
 **Arguments**:
@@ -132,19 +139,19 @@ Mention a command after the command, to get detailed info of the command.
 ### `Info`
 **Permission**: `none`  
 **Arguments**:
-* `[-here]`
+* `[-dm]`
 
-Sends you general info about the bot in a DM.  
-Use `-here` to send the info to the channel, where the command is used.
+Sends you general info about the bot in the channel.  
+Use `-dm` to send the info to your DM.
 
 ----
 ### `Invite`
 **Permission**: `none`  
 **Arguments**:
-* `[-here]`
+* `[-dm]`
 
-Get the invite-link in a DM.  
-Use `-here` to send the invite to the channel, where the command is used.
+Gives you links in the channel.  
+Use `-dm` to send the links to your DM.
 
 ----
 ### `Quote`
@@ -154,12 +161,6 @@ Use `-here` to send the invite to the channel, where the command is used.
 * `<#Channel>`
 
 Quote a message from a user.
-
-----
-### `Server`
-**Permission**: `none`  
-
-Get general info about the guild/server you're online.
 
 ----
 ### `Stats`
@@ -242,7 +243,7 @@ Gives the used command-prefix of the guild.
 * It doesn't have perms to attach files or
 * The joined user is a bot.
 
-Now arguments will show the current settings for the welcome-channel.  
+No arguments will show the current settings for the welcome-channel.  
 `channel set <#channel>` sets the welcome channel to `<#channel>` while `channel reset` removes it.  
 `color set <color>` changes the font-color. It can be either `rgb:r,g,b` or `hex:#rrggbb`. `color reset` resets it to `hex:#ffffff` (white).  
 `image set <image>` changes the image to `<image>`. `image reset` resets it to [[purr|Welcome-images#purr]].
