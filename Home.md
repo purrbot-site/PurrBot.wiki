@@ -7,9 +7,9 @@ Welcome to the wiki of **\*Purr\***!
 ## Pages
 * [[Commands]]
   * [[Fun|Commands#fun]]
+  * [[Guild|Commands#guild]]
   * [[Info|Commands#info]]
   * [[NSFW|Commands#nsfw]]
-  * [[Server|Commands#server]]
 * [[Setup]]
   * [[Changing prefix|Setup#changing-prefix]]
   * [[Setup a welcome-channel|Setup#setup-a-welcome-channel]]
