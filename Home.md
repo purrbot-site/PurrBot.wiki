@@ -1,8 +1,8 @@
-Welcome to the wiki of **\*Purr\***!
+<p align="center">
+  <a href="https://discord.gg/NB7AFqn"><img src="https://discordapp.com/api/guilds/423771795523371019/widget.png?style=banner4"></a>
+</p>
 
-\*Purr* is a simple bot, that utilizes the [Nekos.life-API](https://nekos.life) to provide images of nekos (catgirls), kitsunes (foxgirls) and other stuff for hugging, patting, kissing, etc.  
-
-![Discord Bots](https://discordbots.org/api/widget/servers/425382319449309197.svg?noavatar=true)
+\*Purr* is a simple bot, that utilizes the [Nekos.life-API](https://nekos.life) to provide images of nekos (catgirls), kitsunes (foxgirls) and other stuff for hugging, patting, kissing, etc.
 
 ## Pages
 * [[Commands]]
