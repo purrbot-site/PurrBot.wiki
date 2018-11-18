@@ -1,189 +1,138 @@
-This is a list of all available welcome images:
+This is a list of all available welcome images.  
+Those images are generated and provided with the [PurrBotAPI](https://github.com/Andre601/PurrBotAPI).
 
-# Images
+## Colors
+Made by Andre_601#0601
 
-### Nekos
-* [[Purr|Welcome Images#purr]]
-* [[Neko1|Welcome Images#neko1]]
-* [[Neko2|Welcome Images#neko2]]
+* [[color_black|Welcome Images#color_black]]
+* [[color_blue|Welcome Images#color_blue]]
+* [[color_green|Welcome Images#color_green]]
+* [[color_red|Welcome Images#color_red]]
+* [[color_white|Welcome Images#color_white]]
 
-### Colors
-* [[Red|Welcome Images#red]]
-* [[Green|Welcome Images#green]]
-* [[Blue|Welcome Images#blue]]
+## Gradients
+Made by aBooDyy#9543
 
-### Gradients
-* [[Gradient|Welcome Images#gradient]]
-* [[Gradient_blue|Welcome Images#gradient_blue]]
-* [[Gradient_orange|Welcome Images#gradient_orange]]
-* [[Gradient_green|Welcome Images#gradient_green]]
-* [[Gradient_red1|Welcome Images#gradient_red1]]
-* [[Gradient_red2|Welcome Images#gradient_red2]]
+* [[gradient|Welcome Images#gradient]]
+* [[gradient_blue|Welcome Images#gradient_blue]]
+* [[gradient_dark_red|Welcome Images#gradient_dark_red]]
+* [[gradient_green|Welcome Images#gradient_green]]
+* [[gradient_red|Welcome Images#gradient_red]]
 
-### Nature
-* [[Landscape|Welcome Images#landscape]]
+## Nekos
+Made by Andre_601#0601
 
-### Wood
-* [[Wood1|Welcome Images#wood1]]
-* [[Wood2|Welcome Images#wood2]]
-* [[Wood3|Welcome Images#wood3]]
+* [[neko_cat|Welcome Images#neko_cat]]
+* [[neko_hug|Welcome Images#neko_hug]]
+* [[neko_smiling|Welcome Images#neko_smiling]]
+* [[purr|Welcome Images#purr]]
 
-### Dots
-* [[Dots_blue|Welcome Images#dots_blue]]
-* [[Dots_green|Welcome Images#dots_green]]
-* [[Dots_orange|Welcome Images#dots_orange]]
-* [[Dots_pink|Welcome Images#dots_pink]]
-* [[Dots_red|Welcome Images#dots_red]]
+## Wood
+Made by DasBrin#0001
 
-### Other
-* [[Random|Welcome Images#random]]
-
-## Purr
-The default welcome-image of purr!  
-**Creator**: Andre_601
-
-![](https://i.imgur.com/xIzbqAGm.png)
+* [[wood|Welcome Images#wood]]
+* [[wood_bright|Welcome Images#wood_bright]]
+* [[wood_dark|Welcome Images#wood_dark]]
+* [[wood_grey|Welcome Images#wood_grey]]
 
 ----
-## Neko1
-Image with a neko and a cat.  
-**Creator**: Andre_601
+# Colors
 
-![](https://i.imgur.com/OCSCBbzm.png)
+## color_black
+The hex-color `#000000`
 
-----
-## Neko2
-Image of a neko.  
-**Creator**: Andre_601
+![](https://i.imgur.com/G6QXv8il.png)
 
-![](https://i.imgur.com/DYzsD1Fm.png)
+## color_blue
+The hex-color `#2980b9`
 
-----
-## Red
-The color red (#c0392b)  
-**Creator**: Andre_601
+![](https://i.imgur.com/D2eIncgl.png)
 
-![](https://i.imgur.com/oT4TxHpm.png)
+## color_green
+The hex-color `#27ae60`
 
-----
-## Green
-The color green (#27ae60)  
-**Creator**: Andre_601
+![](https://i.imgur.com/tQ35FK3l.png)
 
-![](https://i.imgur.com/kUDzql2m.png)
+## color_red
+The hex-color `#c0392b`
 
-----
-## Blue
-The color blue (#2980b9)  
-**Creator**: Andre_601
+![](https://i.imgur.com/m9G9Rbfl.png)
 
-![](https://i.imgur.com/pH2gCPRm.png)
+## color_white
+The hex-color `#ffffff`
+
+![](https://i.imgur.com/hOb1umMl.png)
 
 ----
-## Gradient
-A simple gradient.  
-**Creator**: aBooDyy
+# Gradients
 
-![](https://i.imgur.com/UpKN4YLm.png)
+## gradient
+A simple, blue-ish gradient
 
-----
-## Gradient_blue
-Dark-blue gradient.  
-**Creator**: aBooDyy
+![](https://i.imgur.com/JanBv8Zl.png)
 
-![](https://i.imgur.com/UnOZGj4m.png)
+## gradient_blue
+A more blue-colored gradient
 
-----
-## Gradient_orange
-Orange gradient.  
-**Creator**: aBooDyy
+![](https://i.imgur.com/gUBSd0nl.png)
 
-![](https://i.imgur.com/DxFZ1c9m.png)
+## gradient_dark_red
+A gradient in dark red
 
-----
-## Gradient_green
-Green gradient.  
-**Creator**: aBooDyy
+![](https://i.imgur.com/Dk03zKXl.png)
 
-![](https://i.imgur.com/kostTO9m.png)
+## gradient_green
+A green gradient
 
-----
-## Gradient_red1
-Dark-red gradient.  
-**Creator**: aBooDyy
+![](https://i.imgur.com/YkAY7pnl.png)
 
-![](https://i.imgur.com/fcZF2U9m.png)
+## gradient_red
+A (light) red gradient
+
+![](https://i.imgur.com/LdipRqil.png)
 
 ----
-## Gradient_red2
-Light-red gradient.  
-**Creator**: aBooDyy
+# Nekos
 
-![](https://i.imgur.com/vnVwty7m.png)
+## neko_cat
+A neko and a cat, looking at each other OwO
 
-----
-## Landscape
-Landscape at a see (in canada)  
-**Creator**: Kawten
+![](https://i.imgur.com/6EzA8jVl.png)
 
-![](https://i.imgur.com/Y86yNqOm.png)
+## neko_hug
+A neko hugging someone >w<
 
-----
-## Wood1
-light-grey woodplanks.  
-**Creator**: DasBrin
+![](https://i.imgur.com/iwWn3jZl.png)
 
-![](https://i.imgur.com/nT0pvOqm.png)
+## neko_smiling
+A smiling neko UwU
 
-----
-## Wood2
-Dark-grey woodplanks.  
-**Creator**: DasBrin
+![](https://i.imgur.com/W27Ahahl.png)
 
-![](https://i.imgur.com/3THUWX5m.png)
+## purr
+The bot itself
+
+![](https://i.imgur.com/dTZBb5sl.png)
 
 ----
-## Wood3
-Woodplanks.  
-**Creator**: DasBrin
+# Wood
 
-![](https://i.imgur.com/2xcCPOdm.png)
+## wood
+Some wood
 
-----
-## Dots_blue
-White dots on blue background.  
-**Creator**: DasBrin
+![](https://i.imgur.com/R6HpXLil.png)
 
-![](https://i.imgur.com/7LI1o4pm.png)
+## wood_bright
+Some more bright wood
 
-----
-## Dots_green
-White dots on green background.  
-**Creator**: DasBrin
+![](https://i.imgur.com/5hcOu7jl.png)
 
-![](https://i.imgur.com/jhTz3iLm.png)
+## wood_dark
+Some darker wood (Not that much darker tho)
 
-----
-## Dots_orange
-White dots on orange background.  
-**Creator**: DasBrin
+![](https://i.imgur.com/fhOBVrpl.png)
 
-![](https://i.imgur.com/hnaTjxLm.png)
+## wood_grey
+Grey wood
 
-----
-## Dots_pink
-White dots on pink background.  
-**Creator**: DasBrin
-
-![](https://i.imgur.com/BX7Sf3Am.png)
-
-----
-## Dots_red
-White dots on red background.  
-**Creator**: DasBrin
-
-![](https://i.imgur.com/Jokfj9im.png)
-
-----
-## Random
-The option `random` let the bot select one of the above images randomly for every join of a new user.
+![](https://i.imgur.com/2C09rIil.png)
