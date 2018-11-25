@@ -35,6 +35,9 @@ Made by DasBrin#0001
 * [[wood_dark|Welcome Images#wood_dark]]
 * [[wood_grey|Welcome Images#wood_grey]]
 
+## Random
+The `random` option will choose one of the other images randomly for every new player joining.
+
 ----
 # Colors
 
