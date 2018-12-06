@@ -238,12 +238,23 @@ Gives the used command-prefix of the guild.
 * `[color reset]`
 * `[image set <image>]`
 * `[image reset]`
+* `[msg set <message>`
+* `[msg reset]`
+* `[test [image] [color]]`
 
 **Note**: The bot won't create a welcome-image if:
-* It doesn't have perms to attach files or
+* It doesn't have perms to attach files (Will only send the message without the image) or
 * The joined user is a bot.
 
 No arguments will show the current settings for the welcome-channel.  
 `channel set <#channel>` sets the welcome channel to `<#channel>` while `channel reset` removes it.  
 `color set <color>` changes the font-color. It can be either `rgb:r,g,b` or `hex:#rrggbb`. `color reset` resets it to `hex:#ffffff` (white).  
 `image set <image>` changes the image to `<image>`. `image reset` resets it to [[purr|Welcome-images#purr]].
+`msg set <message>` sets the greeting-message that is send with the image. `msg reset` changes it back to `Welcome {mention}!`
+`test [image] [color]` lets you test an image with an optional image type and text color.
+
+The greeting message supports arguments:
+* `{mention}` Mention of the joined user
+* `{name}` Name of the joined user
+* `{guild}` Guild name
+* `{count}` Member count of guild
