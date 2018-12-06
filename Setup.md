@@ -37,5 +37,14 @@ The command is `{p}welcome color set <color>` where `<color>` can be either be a
 You have to prefix the color with either `rgb:` or `hex:`.  
 Example: For the text color red can I either use `rgb:255,0,0` or `hex:#ff0000`.
 
+And finally is it also possible, to change the greeting message which by default is `Welcome {mention}!`.  
+You can do that by using `{p}welcome msg set <your message>`
+
+Multiple placeholders are supported in the message:
+* `{mention}` will be replaced with a mention of the user
+* `{name}` will show the username
+* `{guild}` shows the name of the guild 
+* `{count}` shows the member count of the guild
+
 Notes:  
-In case of when the bot has write message permission, but not attach files-permission, does \*Purr* only send the message without any image attached.
+In case of when the bot does have write message permission, but not attach files-permission, will \*Purr* only send the message without any image attached to it.
