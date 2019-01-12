@@ -140,9 +140,11 @@ Mention a command after the command, to get detailed info of the command.
 **Permission**: `none`  
 **Arguments**:
 * `[-dm]`
+* `[-github]`
 
 Sends you general info about the bot in the channel.  
-Use `-dm` to send the info to your DM.
+Use `-dm` to send the info to your DM.  
+`-github` gives info about the latest commit.
 
 ----
 ### `Invite`
@@ -158,9 +160,11 @@ Use `-dm` to send the links to your DM.
 **Permission**: `none`  
 **Arguments**:
 * `<MessageID>`
-* `<#Channel>`
+* `[#Channel]`
 
-Quote a message from a user.
+Quote a message from a user.  
+The channel is optional.  
+The quote will be a generated image from the [Quote-API](https://purrbot.site/api/quote) that was made for it.
 
 ----
 ### `Stats`
