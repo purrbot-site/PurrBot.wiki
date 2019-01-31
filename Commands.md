@@ -11,14 +11,39 @@ Additional permissions are mentioned under `Bot requires:`
 
 ### [Fun](#category-fun)
 * [Cuddle](#cuddle)
-* [](#)
-* [](#)
-* [](#)
-* [](#)
-* [](#)
-* [](#)
-* [](#)
-* [](#)
+* [Fakegit](#fakegit)
+* [Gecg](#gecg)
+* [Hug](#hug)
+* [Kiss](#kiss)
+* [Kitsune](#kitsune)
+* [Neko](#neko)
+* [Pat](#pat)
+* [Poke](#poke)
+* [Ship](#ship)
+* [Slap](#slap)
+* [Tickle](#tickle)
+
+### [Guild](#category-guild)
+* [Debug](#debug)
+* [Prefix](#prefix)
+* [Welcome](#welcome)
+
+### [Info](#category-info)
+* [Emote](#emote)
+* [Guild](#guild)
+* [Help](#help)
+* [Info](#info)
+* [Invite](#invite)
+* [Ping](#ping)
+* [Quote](#quote)
+* [Stats](#stats)
+* [User](#user)
+
+### [NSFW](#category-nsfw)
+* [Fuck](#fuck)
+* [Lesbian](#lesbian)
+* [Lewd](#lewd)
+* [Yurifuck](#yurifuck)
 
 ----
 ## Category: Fun
@@ -101,7 +126,8 @@ Gives a image of a kitsune (foxgirl). ([Example](https://cdn.nekos.life/fox_girl
 ----
 ### Neko
 > **Permission**: `None`  
-> **Bot requires**: `None`  
+> **Bot requires**:
+> * `Add reactions` (For the `-slide` argument)  
 > 
 > **Aliases**:
 > * `Catgirl`
@@ -309,14 +335,142 @@ Provides basic information about the bot or about the latest commit made on GitH
 You can use `-dm` to send this info into your DMs.
 
 ----
-### 
+### Invite
 > **Permission**: `None`  
 > **Bot requires**: `None`  
 > 
-> **Aliases**: ``
+> **Aliases**:
+> * `Links`
 > 
-> **Arguments**: ``
+> **Arguments**:
+> * `[-dm]`
 
-
+Sends you links to invite the bot, or join the support-Discord.  
+Use `-dm` to send the links to your DMs.
 
 ----
+### Ping
+> **Permission**: `None`  
+> **Bot requires**: `None`  
+> 
+> **Aliases**: `None`
+> 
+> **Arguments**:
+> * `[-api]`
+
+Returns the time in ms the bot needed to edit a message, or the ping to the API, when using `-api`.
+
+----
+### Quote
+> **Permission**: `None`  
+> **Bot requires**:
+> * `See message history` (For your channel and/or the mentioned channel)  
+> 
+> **Aliases**: `None`
+> 
+> **Arguments**:
+> * `<MessageID>`
+> * `[#channel]`
+
+Quotes a message from a user, using the [PurrBotAPI](https://purrbot.site/api/quote) to generate a image looking like a Discord-message.  
+`<MessageID>` is the ID of the message that should be quoted.  
+`[#channel]` is only needed, if the message is in a channel that isn't the same as the one you execute the command in.
+
+The bot won't quote messages from NSFW-channels if your own isn't one.
+
+----
+### Stats
+> **Permission**: `None`  
+> **Bot requires**: `None`  
+> 
+> **Aliases**:
+> * `Stat`
+> * `Statistic`
+> * `Statistics`
+> 
+> **Arguments**: `None`
+
+Shows statistics of the bot.
+
+----
+### User
+> **Permission**: `None`  
+> **Bot requires**: `None`  
+> 
+> **Aliases**:
+> * `Member`
+> * `Userinfo`
+> * `Userstats`
+> 
+> **Arguments**:
+> * `[@user]`
+
+Shows information about yourself or a mentioned user.
+
+----
+## Category: NSFW
+
+### Fuck
+> **Permission**: `None`  
+> **Bot requires**: `None`  
+> 
+> **Aliases**:
+> * `Sex`
+> 
+> **Arguments**:
+> * `<@user>`
+
+**This command can only be run in NSFW-labeled channels!**
+
+Askes the mentioned user to have sex with you.  
+The user has to accept it by typing `>accept` into the chat, or it times out after a minute.
+
+----
+### Lesbian
+> **Permission**: `None`  
+> **Bot requires**: `None`  
+> 
+> **Aliases**:
+> * `Les`
+> 
+> **Arguments**: `None`
+
+**This command can only be run in NSFW-labeled channels!**
+
+Gives a image/gif of two girls having fun with each other, or with themself.
+
+----
+### Lewd
+> **Permission**: `None`  
+> **Bot requires**:
+> * `Add reactions` (For the `-slide` argument)
+> 
+> **Aliases**: `None`
+> 
+> **Arguments**:
+> * `[-gif]`
+> * `[-slide]`
+
+**This command can only be run in NSFW-labeled channels!**
+
+Gives a image of a lewd Neko.  
+Use `-gif` to get a gif and `-slide` to create a slideshow with 30 images (Both arguments can be combined).
+
+----
+### Yurifuck
+> **Permission**: `None`  
+> **Bot requires**: `None`  
+> 
+> **Aliases**:
+> * `Yfuck`
+> * `Ysex`
+> * `Yurifuck`
+> * `Yurisex`
+> 
+> **Arguments**:
+> * `<@user>`
+
+**This command can only be run in NSFW-labeled channels!**
+
+Similar like [Fuck](#fuck), but with two females.  
+The asked user has to accept by typing `>yus` or the request times out after a minute.
