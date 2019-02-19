@@ -267,7 +267,7 @@ Color can either be `rgb:` with rgb values (`rgb:255,0,0`) or `hex:` with hexade
 * `[msg reset]`: Resets the message back to the normal `Welcome {mention}!`
 * `[test [image] [color]]`: Creates an test-image with a optional image and text color.
 
-**Placeholders** (Usable in the `set msg <message>` argument):
+**Placeholders** (Usable in the `msg set <message>` argument):
 * `{count}`: The current member-count of the guild.
 * `{guild}`: The name of the guild.
 * `{mention}`: The joined user as mention.
