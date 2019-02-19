@@ -77,7 +77,7 @@ The other options should be filled out, to prevent any errors, that could happen
 `db-ip` needs to be the IP of your RethinkDB database (should be localhost/127.0.0.1 by default).  
 `db-name` is the name of your database, that contains the tables.  
 `db-guildTable` will be the name of the table that saves guild settings.  
-`db-memberTable` is for saving XP and level of members (This is used for the main guild defined in the [IDs.java]
+`db-memberTable` is for saving XP and level of members (This is used for the main guild defined in the [IDs.java])
 
 ## Final words and information
 With this things done, you should be able to host and run the bot on your own.  
