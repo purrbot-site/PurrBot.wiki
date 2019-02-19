@@ -69,9 +69,11 @@ Lets you cuddle one or multiple mentioned users.
 > **Aliases**:
 > * `git`  
 > 
-> **Arguments**: `None`
+> **Arguments**:
+> * `-clear`
 
-Creates a webhook (if bot has `Manage webhook` permission) or a embed, that looks like one from GitHub, when commiting changes.
+Creates a webhook (if bot has `Manage webhook` permission) or a embed, that looks like one from GitHub, when commiting changes.  
+Use `-clear` to clear the webhook(s) that are used in the current channel. The Bot will delete any webhook with the name "PurrBot-Fakegit".
 
 ----
 ### Gecg
