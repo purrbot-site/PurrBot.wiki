@@ -1,6 +1,6 @@
 [PurrBot#main (L76-L80)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/com/andre601/purrbot/core/PurrBot.java#L76-L80
 [PurrBot#main (L88-L113)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/com/andre601/purrbot/core/PurrBot.java#L88-L113
-[MessageUtil#updateData (L296-L325)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/com/andre601/purrbot/util/messagehandling/MessageUtil.java#L296-L325
+[MessageUtil#updateData (L304-L322)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/com/andre601/purrbot/util/messagehandling/MessageUtil.java#L304-L322
 [MIT-License]: https://github.com/Andre601/PurrBot/blob/master/LICENSE
 
 [RethinkDB]: https://rethinkdb.com
@@ -35,7 +35,7 @@ Those parts can be found at those locations:
 
 - [PurrBot#main (L76-L80)]
 - [PurrBot#main (L88-L113)]
-- [MessageUtil#updateData (L296-L325)]
+- [MessageUtil#updateData (L304-L322)]
 
 This should pretty much prevent any kind of errors.
 
