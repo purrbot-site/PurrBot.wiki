@@ -115,7 +115,7 @@ A smiling neko UwU
 ## purr
 The bot itself
 
-![](https://i.imgur.com/dTZBb5sl.png)
+![](https://i.imgur.com/MqfrzZal.png)
 
 ----
 # Wood
