@@ -10,7 +10,7 @@
   * [[Setup a welcome-channel|Setup#setup-a-welcome-channel]]
 * [[Selfhosting]]
 * [[Credits]]
-* [[Welcome-Images]]
+* [[Welcome Images]]
 
 
 <p align="center">
