@@ -11,4 +11,4 @@
   * [[Setup a welcome-channel|Setup#setup-a-welcome-channel]]
 * [[Selfhosting]]
 * [[Credits]]
-* [[Welcome-images]]
+* [[Welcome images]]
