@@ -250,7 +250,7 @@ Lets you change or reset the bots prefix for your guild. (Default one is `.`)
 > * `[image reset]`
 > * `[msg set <message>]`
 > * `[msg reset]`
-> * `[test [image] [color]]`
+> * `[test [image] [color] [msg]]`
 
 Lets you set different parts of Purr's welcome-feature.  
 Providing no arguments will show what the current settings are.
@@ -265,7 +265,7 @@ Color can either be `rgb:` with rgb values (`rgb:255,0,0`) or `hex:` with hexade
 * `[image reset]`: Resets the image back to the default one ([[Purr|Welcome-images#purr]])
 * `[msg set <message>]`: Sets the message to the provided one. The message is shown with the image and you can use placeholders (See below).
 * `[msg reset]`: Resets the message back to the normal `Welcome {mention}!`
-* `[test [image] [color]]`: Creates an test-image with a optional image and text color.
+* `[test [image] [color] [msg]]`: Creates an test-image with a optional image, text color and message.
 
 **Placeholders** (Usable in the `msg set <message>` argument):
 * `{count}`: The current member-count of the guild.
