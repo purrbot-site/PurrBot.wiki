@@ -1,50 +1,57 @@
-# Notes
-This page provides info on how to setup certain things.  
-Please replace `{p}` in the commands with the actually used command-prefixes of your guild.  
-You can find out what command-prefix your guild has, by simply mentioning the bot.
+# Welcome channel
+The welcome channel allows you to greet people with a message and image when they join your Discord.
 
-# changing prefix
-Changing a prefix is pretty easy.  
-You first need to make sure, that you're actually the guild-owner, or at least have the `MANAGE_SERVER` permission.
+## Notes
+Before you set up the channel, make sure you have made the following checks first:
+- You have `manage server` permission or are the Owner of the Discord.
+- The Bot has `read messages`, `send messages` and `attach files` permission in the channel where welcome messages should be posted.
 
-To change the prefix, just type `{p}prefix set <new prefix>`, where `<new prefix>` is any string, that you provide.  
-I personally recommend to change it to a symbol, that can be easily used on mobile.  
-If you want to reset the prefix back to the default one, just run `{p}prefix reset`.
+Also for simplicity reasons will we use the default prefix (`.`) here.  
+If you have changed your prefix, use the one that you set instead.
 
-If you for some reason aren't able to reset the prefix, you can do a *hard reset* by kicking the bot and re-inviting it to your guild. Note that this action will also reset the other data, like the welcome channel.
+## Step 1: Set a channel
+> **Required step?** Yes  
+> **Default**: `None`
 
-# setup a welcome-channel
-The welcome-channel is an easy way to have a channel, where \*Purr* greets the joining users with a message and an image.
+You first have to set a channel, before you can greet people.  
+To do that, run `.welcome channel set #channel` where `#channel` is the channel you want to use for greeting people.
 
-Setting up the channel is fairly easy. First you have to make sure, that the following requirements are met:
+You can reset this any time by using `.welcome channel reset`
 
-**For you**:
-* You have the `MANAGE_SERVER` permission in discord or are the Owner of it.
-* You have developer-mode enabled in your settings.
+## Step 2: Set an image
+> **Required step?** No  
+> **Default**: [[Purr|Welcome Images#purr]]
 
-**For the bot**:
-* The bot has send message and attach files permission in the channel, where she should welcome the users.
+You can change the image that is shown with one of the images in [[this list|Welcome images]].  
+Just use `.welcome image set <image>` (replace `<image>` with the name of the image.)
 
-**Other note**: The bot won't trigger on joins of other bots. It will only send a message when a user joins.  
-To setup the channel, copy the id of the channel, by rightlicking it (holding on it on mobile) and choose "Copy ID".  
-Then run the command `{p}welcome channel set <channelID>`. Replace `<channelID>` with the copied id.
+You can reset it with `.welcome image reset`
 
-You can change the image, that is shown with `{p}welcome image set <image>`  
-`<image>` can be any of the images, that you can find [[here|Welcome Images]].
+## Step 3: Set a text colour
+> **Required step?** No  
+> **Default**: `hex:000000`
 
-It's also possible to change the font-color.  
-The command is `{p}welcome color set <color>` where `<color>` can be either be a rgb or a hex-value.  
-You have to prefix the color with either `rgb:` or `hex:`.  
-Example: For the text color red can I either use `rgb:255,0,0` or `hex:#ff0000`.
+Perhaps you want to use an image where the text isn't really visible or you just want to have your own colour.  
+To change the text colour run `.welcome color set <color>`. `<color>` has to either be `rgb:r,g,b` or `hex:rrggbb`
 
-And finally is it also possible, to change the greeting message which by default is `Welcome {mention}!`.  
-You can do that by using `{p}welcome msg set <your message>`
+You can reset the colour back to `hex:000000` with `.welcome color reset`
 
-Multiple placeholders are supported in the message:
-* `{mention}` will be replaced with a mention of the user
-* `{name}` will show the username
-* `{guild}` shows the name of the guild 
-* `{count}` shows the member count of the guild
+## Step 4: Set a message
+> **Required step?** No  
+> **Default**: `Welcome {mention}!`
 
-Notes:  
-In case of when the bot does have write message permission, but not attach files-permission, will \*Purr* only send the message without any image attached to it.
+You can set your very own welcome message that is shown next to the image.  
+To do that run `.welcome msg set <message>` where `<message>` can be anything you want.  
+You can also use placeholders:
+- `{count}` The member count of the Discord
+- `{guild}` The name of the Discord
+- `{mention}` The joined user as a mention
+- `{name}` The name of the joined user
+
+## Final Step: Testing
+> **Required step?** No  
+> **Default**: `Uses saved values`
+
+You can test combinations of text colour and images at any time with the test argument.  
+Just running `.welcome test` generates an image with the saved values and no message.  
+The entire syntax is `.welcome test [image] [color] [text]` and each argument is optional. However, if you want to use a later argument (for example `[color]`) then you have to provide the previous argument(s) (`[image]`).
