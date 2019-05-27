@@ -1,1 +1,4 @@
-[![](https://i.imgur.com/2qgmLWs.png)](https://purrbot.site)
+> **Website**: https://purrbot.site  
+> **API**: https://purrbot.site/api  
+>   
+> Purr is under the [MIT-License](https://github.com/Andre601/PurrBot/blob/master/LICENSE)
