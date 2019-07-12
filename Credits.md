@@ -8,6 +8,7 @@
 [Nekos.life]: https://nekos.life
 [IamTails]: https://github.com/IamTails
 [RethinkDB]: https://github.com/rethinkdb/rethinkdb
+[Rethink]: https://github.com/rethinkdb
 [DBL-Java-library]: https://github.com/DiscordBotList/DBL-Java-Library
 [DiscordBotList]: https://github.com/DiscordBotList
 [Gson]: https://github.com/google/gson
@@ -21,7 +22,7 @@
 | ------------------ | -------------------- | -------------------- | ------------------------------------------ |  
 | [JDA]              | [DV8FromTheWorld]    | Apache 2.0           | Main Discord-API for java                  |
 | [Nekos.life]       | [IamTails]           | GPL                  | API for providing images                   |
-| [RethinkDB]        | No clear main author | Apache 2.0           | JSON-based database-driver                 |
+| [RethinkDB]        | [RethinkDB][Rethink] | Apache 2.0           | JSON-based database-driver                 |
 | [DBL-Java-library] | [DiscordBotList]     | Apache 2.0           | API for posting stats on discordbots.org   |
 | [Gson]             | [Google]             | Apache 2.0           | API for simple JSON-usage.                 |
 | [Spark]            | [perwendel]          | Apache 2.0           | Used for the vote-listener (web-framework) |
