@@ -53,7 +53,10 @@ Additional permissions are mentioned under `Bot requires:`
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `cuddles`  
+> * `Cuddles`
+> * `Snuggle`
+> * `Snuggles`
+> * `Squeeze`
 > 
 > **Arguments**:
 > * `<@user ...>`
@@ -70,21 +73,10 @@ Lets you cuddle one or multiple mentioned users.
 > * `git`  
 > 
 > **Arguments**:
-> * `[-clear]`
+> * `[--clear]`
 
 Creates a webhook (if bot has `Manage webhook` permission) or a embed, that looks like one from GitHub, when commiting changes.  
-Use `-clear` to clear the webhook(s) that are used in the current channel. The Bot will delete any webhook with the name "PurrBot-Fakegit".
-
-----
-### Gecg
-> **Permission**: `None`  
-> **Bot requires**: `None`  
-> 
-> **Aliases**: `None`  
-> 
-> **Arguments**: `none`
-
-Gives a image of from nekos.life about genetically engineered catgirls. ([Example](https://cdn.nekos.life/gecg/3.jpg))
+Use `--clear` to clear the webhook(s) that are used in the current channel. The Bot will delete any webhook with the name "PurrBot-Fakegit".
 
 ----
 ### Hug
@@ -126,20 +118,32 @@ Lets you kiss one or multiple mentioned user.
 Gives a image of a kitsune (foxgirl). ([Example](https://cdn.nekos.life/fox_girl/kitsune_055.jpg))
 
 ----
+### Lick
+> **Permission**: `None`  
+> **Bot requires**: `None`
+> 
+> **Aliases**: `None`  
+>
+> **Arguments**:
+> * `<@user ...>`
+
+Lets you lick one or multiple mentioned user.
+
+----
 ### Neko
 > **Permission**: `None`  
 > **Bot requires**:
-> * `Add reactions` (For the `-slide` argument)  
+> * `Add reactions` (For the `--slide` argument)  
 > 
 > **Aliases**:
 > * `Catgirl`
 > 
 > **Arguments**:
-> * `[-gif]`
-> * `[-slide]`
+> * `[--gif]`
+> * `[--slide]`
 
 Gives an image of a neko (catgirl). ([Example](https://cdn.nekos.life/neko/neko235.jpg))  
-`[-gif]` returns a gif of a neko and `[-slide]` creates a slideshow with 30 images (both arguments can be combined).
+`[--gif]` returns a gif of a neko and `[--slide]` creates a slideshow with 20 images (both arguments can be combined).
 
 ----
 ### Pat
@@ -148,6 +152,7 @@ Gives an image of a neko (catgirl). ([Example](https://cdn.nekos.life/neko/neko2
 > 
 > **Aliases**:
 > * `Patting`
+> * `Pet`
 > 
 > **Arguments**:
 > * `<@user ...>`
@@ -181,7 +186,7 @@ Lets you poke one or multiple mentioned user.
 > * `[@user]`
 
 Will make the bot show how likely you match with someone else.  
-You can optionall mention a second user to instead ship those two with each other.
+You can optionally mention a second user to instead ship those two with each other.
 
 ----
 ### Slap
@@ -210,17 +215,6 @@ Lets you tickle one or multiple user.
 ----
 ## Category: Guild
 
-### Debug
-> **Permission**: `Manage Server`  
-> **Bot requires**: `None`  
-> 
-> **Aliases**: `None`
-> 
-> **Arguments**: `None`
-
-Creates a debug, that contains useful information.
-
-----
 ### Prefix
 > **Permission**: `Manage server`  
 > **Bot requires**: `None`  
@@ -286,10 +280,10 @@ Color can either be `rgb:` with rgb values (`rgb:255,0,0`) or `hex:` with hexade
 > 
 > **Arguments**:
 > * `<:emote:>`
-> * `[-search]`
+> * `[--search]`
 
 Gives information about a provided emote.  
-If the `-search` argument is used will the bot check the past 100 message for any emote and return the first one it can find.
+If the `--search` argument is used will the bot check the past 100 messages for any emote and return the first one it can find.
 
 ----
 ### Guild
@@ -330,11 +324,10 @@ Lists all available commands, or gives information about one, when specified.
 > * `Information`
 > 
 > **Arguments**:
-> * `[-dm]`
-> * `[-github]`
+> * `[--dm]`
 
-Provides basic information about the bot or about the latest commit made on GitHub if `-github` is used.  
-You can use `-dm` to send this info into your DMs.
+Provides basic information about the bot.  
+You can use `--dm` to send this info into your DMs.
 
 ----
 ### Invite
@@ -345,10 +338,10 @@ You can use `-dm` to send this info into your DMs.
 > * `Links`
 > 
 > **Arguments**:
-> * `[-dm]`
+> * `[--dm]`
 
 Sends you links to invite the bot, or join the support-Discord.  
-Use `-dm` to send the links to your DMs.
+Use `--dm` to send the links to your DMs.
 
 ----
 ### Ping
@@ -358,9 +351,9 @@ Use `-dm` to send the links to your DMs.
 > **Aliases**: `None`
 > 
 > **Arguments**:
-> * `[-api]`
+> * `[--api]`
 
-Returns the time in ms the bot needed to edit a message, or the ping to the API, when using `-api`.
+Returns the time in ms the bot needed to edit a message, or the ping to the Discord API, when using `--api`.
 
 ----
 ### Quote
@@ -374,11 +367,11 @@ Returns the time in ms the bot needed to edit a message, or the ping to the API,
 > * `<MessageID>`
 > * `[#channel]`
 
-Quotes a message from a user, using the [PurrBotAPI](https://purrbot.site/api/quote) to generate a image looking like a Discord-message.  
+Quotes a message from a user, using the [PurrBotAPI](https://purrbot.site/api/quote) to generate an image looking like a Discord-message.  
 `<MessageID>` is the ID of the message that should be quoted.  
 `[#channel]` is only needed, if the message is in a channel that isn't the same as the one you execute the command in.
 
-The bot won't quote messages from NSFW-channels if your own isn't one.
+The bot won't quote messages from NSFW channels when the channel you're using the command in isn't one.
 
 ----
 ### Stats
@@ -425,7 +418,7 @@ Shows information about yourself or a mentioned user.
 **This command can only be run in NSFW-labeled channels!**
 
 Askes the mentioned user to have sex with you.  
-The user has to accept it by typing `>accept` into the chat, or it times out after a minute.
+The mentioned used can accept or deny the request by clicking on the corresponding reactions of the message.
 
 ----
 ### Lesbian
@@ -439,7 +432,7 @@ The user has to accept it by typing `>accept` into the chat, or it times out aft
 
 **This command can only be run in NSFW-labeled channels!**
 
-Gives a image/gif of two girls having fun with each other, or with themself.
+Gives an image/gif of two girls having fun with each other, or with themselves.
 
 ----
 ### Lewd
@@ -450,13 +443,13 @@ Gives a image/gif of two girls having fun with each other, or with themself.
 > **Aliases**: `None`
 > 
 > **Arguments**:
-> * `[-gif]`
-> * `[-slide]`
+> * `[--gif]`
+> * `[--slide]`
 
 **This command can only be run in NSFW-labeled channels!**
 
-Gives a image of a lewd Neko.  
-Use `-gif` to get a gif and `-slide` to create a slideshow with 30 images (Both arguments can be combined).
+Gives an image of a lewd Neko.  
+Use `--gif` to get a gif and `--slide` to create a slideshow with 20 images (Both arguments can be combined).
 
 ----
 ### Yurifuck
@@ -474,5 +467,5 @@ Use `-gif` to get a gif and `-slide` to create a slideshow with 30 images (Both 
 
 **This command can only be run in NSFW-labeled channels!**
 
-Similar like [Fuck](#fuck), but with two females.  
-The asked user has to accept by typing `>yus` or the request times out after a minute.
+Similar to [Fuck](#fuck), but with two females.  
+The mentioned used can accept or deny the request by clicking on the corresponding reactions of the message.
