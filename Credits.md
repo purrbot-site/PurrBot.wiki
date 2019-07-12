@@ -8,8 +8,6 @@
 [Nekos.life]: https://nekos.life
 [IamTails]: https://github.com/IamTails
 [RethinkDB]: https://github.com/rethinkdb/rethinkdb
-[debug.scarsz.me]: https://debug.scarsz.me/
-[Scarsz]: https://github.com/Scarsz
 [DBL-Java-library]: https://github.com/DiscordBotList/DBL-Java-Library
 [DiscordBotList]: https://github.com/DiscordBotList
 [Gson]: https://github.com/google/gson
