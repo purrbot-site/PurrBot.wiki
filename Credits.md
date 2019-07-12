@@ -19,13 +19,12 @@
 [jda-command]: https://github.com/rainestormee/jda-command
 [rainestormee]: https://github.com/rainestormee
 
-| Name               | Author               | License                  | Used for                                   |  
-| ------------------ | -------------------- | ------------------------ | ------------------------------------------ |  
-| [JDA]              | [DV8FromTheWorld]    | Apache 2.0               | Main Discord-API for java                  |
-| [Nekos.life]       | [IamTails]           | GPL                      | API for providing images                   |
-| [RethinkDB]        | No clear main author | Apache 2.0               | JSON-based database-driver                 |
-| [debug.scarsz.me]  | [Scarsz]             | Private (no license)     | Used for `.debug`                          |
-| [DBL-Java-library] | [DiscordBotList]     | Apache 2.0               | API for posting stats on discordbots.org   |
-| [Gson]             | [Google]             | Apache 2.0               | API for simple JSON-usage.                 |
-| [Spark]            | [perwendel]          | Apache 2.0               | Used for the vote-listener (web-framework) |
-| [jda-command]      | [rainestormee]       | No license (Open source) | Used for command-handling.                 |
+| Name               | Author               | License              | Used for                                   |  
+| ------------------ | -------------------- | -------------------- | ------------------------------------------ |  
+| [JDA]              | [DV8FromTheWorld]    | Apache 2.0           | Main Discord-API for java                  |
+| [Nekos.life]       | [IamTails]           | GPL                  | API for providing images                   |
+| [RethinkDB]        | No clear main author | Apache 2.0           | JSON-based database-driver                 |
+| [DBL-Java-library] | [DiscordBotList]     | Apache 2.0           | API for posting stats on discordbots.org   |
+| [Gson]             | [Google]             | Apache 2.0           | API for simple JSON-usage.                 |
+| [Spark]            | [perwendel]          | Apache 2.0           | Used for the vote-listener (web-framework) |
+| [jda-command]      | [rainestormee]       | Apache 2.0           | Used for command-handling.                 |
