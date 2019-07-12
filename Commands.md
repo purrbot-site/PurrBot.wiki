@@ -16,6 +16,7 @@ Additional permissions are mentioned under `Bot requires:`
 * [Hug](#hug)
 * [Kiss](#kiss)
 * [Kitsune](#kitsune)
+* [Lick](#lick)
 * [Neko](#neko)
 * [Pat](#pat)
 * [Poke](#poke)
@@ -24,7 +25,6 @@ Additional permissions are mentioned under `Bot requires:`
 * [Tickle](#tickle)
 
 ### [Guild](#category-guild)
-* [Debug](#debug)
 * [Prefix](#prefix)
 * [Welcome](#welcome)
 
