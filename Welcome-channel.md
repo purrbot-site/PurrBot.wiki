@@ -1,4 +1,3 @@
-# Welcome channel
 The welcome channel allows you to greet people with a message and image when they join your Discord.
 
 ## Notes
