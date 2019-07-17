@@ -5,10 +5,11 @@
   * [[Guild|Commands#guild]]
   * [[Info|Commands#info]]
   * [[NSFW|Commands#nsfw]]
-* [[Setup a welcome channel|Setup]]
+* [[Setup a welcome channel|Welcome channel]]
 * [[Selfhosting]]
 * [[Credits]]
 * [[Welcome Images]]
+* [[FAQ]]
 
 
 <p align="center">
