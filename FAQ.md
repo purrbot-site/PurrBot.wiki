@@ -37,5 +37,7 @@ See [[This page|Welcome channel]] for a tutorial.
 ----
 > ### The bot posted a questionable image depicting Lolis or similar
 
-The bot uses the [nekos.life] API for images used in the different commands like [[.neko|Commands#neko]] or [[.lewd|Commands#lewd]]  
-I'm not the owner of this API and therefor in no way responsible for the images that are provided by this API. If you encounter an image that can be seen as against Discord ToS/Guidelines, join the nekos.life Discord and report the image to the mods of the Discord.
+Note that all provided images (with exceptions of images for [[.lick|Commands#lick]]) are provided through the [nekos.life API][nekos.life].  
+I'm in not the owner of the API, not have access to it in any way to change and remove images for it. I'm only a user of the API and therefore not responsible for the provided content by said API.
+
+If you encounter an image that is considered against Discord ToS (i.e. depicting nsfw Lolis) report it to the owner of the nekos.life API and not me, by joining their discord.
