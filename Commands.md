@@ -4,7 +4,7 @@ The default prefix is `.` but can be changed with the [[prefix-command|Commands#
 
 Some important notes:  
 * `Permission:` means normal discord-permissions the executor of the commands needs.  
-* All commands require `Read channel`, `Send message` and `Embed link` for the bot to work.  
+* All commands require `Read channel`, `Send Message` and `Embed link` for the bot to work.  
 Additional permissions are mentioned under `Bot requires:`
 * `<argument>` are required and `[argument]` are optional.  
 * `...` in arguments means, that you can have multiple args there.
@@ -75,7 +75,7 @@ Lets you cuddle one or multiple mentioned users.
 > **Arguments**:
 > * `[--clear]`
 
-Creates a webhook (if bot has `Manage webhook` permission) or a embed, that looks like one from GitHub, when commiting changes.  
+Creates a webhook (if the bot has `Manage webhook` permission) or an embed, that looks like one from GitHub when committing changes.  
 Use `--clear` to clear the webhook(s) that are used in the current channel. The Bot will delete any webhook with the name "PurrBot-Fakegit".
 
 ----
@@ -115,7 +115,7 @@ Lets you kiss one or multiple mentioned user.
 > 
 > **Arguments**: `none`
 
-Gives a image of a kitsune (foxgirl). ([Example](https://cdn.nekos.life/fox_girl/kitsune_055.jpg))
+Gives an image of a kitsune (fox girl). ([Example](https://cdn.nekos.life/fox_girl/kitsune_055.jpg))
 
 ----
 ### Lick
@@ -142,8 +142,8 @@ Lets you lick one or multiple mentioned user.
 > * `[--gif]`
 > * `[--slide]`
 
-Gives an image of a neko (catgirl). ([Example](https://cdn.nekos.life/neko/neko235.jpg))  
-`[--gif]` returns a gif of a neko and `[--slide]` creates a slideshow with 20 images (both arguments can be combined).
+Gives an image of a Neko (catgirl). ([Example](https://cdn.nekos.life/neko/neko235.jpg))  
+`[--gif]` returns a gif of a Neko and `[--slide]` creates a slideshow with 20 images (both arguments can be combined).
 
 ----
 ### Pat
@@ -350,10 +350,9 @@ Use `--dm` to send the links to your DMs.
 > 
 > **Aliases**: `None`
 > 
-> **Arguments**:
-> * `[--api]`
+> **Arguments**: `none`
 
-Returns the time in ms the bot needed to edit a message, or the ping to the Discord API, when using `--api`.
+Returns the delay of editing the message, the delay to the API and the WebSocket delay in milliseconds.
 
 ----
 ### Quote
