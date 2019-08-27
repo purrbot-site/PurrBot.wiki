@@ -17,13 +17,16 @@
 [perwendel]: https://github.com/perwendel
 [jda-command]: https://github.com/rainestormee/jda-command
 [rainestormee]: https://github.com/rainestormee
+[JavaBotBlockAPI]: https://github.com/botblock/JavaBotBlockAPI
+[Andre601]: https://github.com/Andre601
 
-| Name               | Author               | License              | Used for                                   |  
-| ------------------ | -------------------- | -------------------- | ------------------------------------------ |  
-| [JDA]              | [DV8FromTheWorld]    | Apache 2.0           | Main Discord-API for java                  |
-| [Nekos.life]       | [IamTails]           | GPL                  | API for providing images                   |
-| [RethinkDB]        | [RethinkDB][Rethink] | Apache 2.0           | JSON-based database-driver                 |
-| [DBL-Java-library] | [DiscordBotList]     | Apache 2.0           | API for posting stats on discordbots.org   |
-| [Gson]             | [Google]             | Apache 2.0           | API for simple JSON-usage.                 |
-| [Spark]            | [perwendel]          | Apache 2.0           | Used for the vote-listener (web-framework) |
-| [jda-command]      | [rainestormee]       | Apache 2.0           | Used for command-handling.                 |
+| Name               | Author               | License              | Used for                                    |  
+| ------------------ | -------------------- | -------------------- | ------------------------------------------- |  
+| [JDA]              | [DV8FromTheWorld]    | Apache 2.0           | Main Discord-API for java                   |
+| [Nekos.life]       | [IamTails]           | GPL                  | API for providing images                    |
+| [RethinkDB]        | [RethinkDB][Rethink] | Apache 2.0           | JSON-based database-driver                  |
+| [DBL-Java-library] | [DiscordBotList]     | Apache 2.0           | API for posting stats on discordbots.org    |
+| [Gson]             | [Google]             | Apache 2.0           | API for simple JSON-usage.                  |
+| [Spark]            | [perwendel]          | Apache 2.0           | Used for the vote-listener (web-framework)  |
+| [jda-command]      | [rainestormee]       | Apache 2.0           | Used for command-handling.                  |
+| [JavaBotBlockAPI]  | [Andre601]           | MIT                  | API for posting stats to different botlists |
