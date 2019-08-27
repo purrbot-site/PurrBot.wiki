@@ -417,7 +417,7 @@ Shows information about yourself or a mentioned user.
 **This command can only be run in NSFW-labeled channels!**
 
 Askes the mentioned user to have sex with you.  
-The mentioned used can accept or deny the request by clicking on the corresponding reactions of the message.
+The mentioned user can accept or deny the request by clicking on the corresponding reactions of the message.
 
 ----
 ### Lesbian
@@ -467,4 +467,4 @@ Use `--gif` to get a gif and `--slide` to create a slideshow with 20 images (Bot
 **This command can only be run in NSFW-labeled channels!**
 
 Similar to [Fuck](#fuck), but with two females.  
-The mentioned used can accept or deny the request by clicking on the corresponding reactions of the message.
+The mentioned user can accept or deny the request by clicking on the corresponding reactions of the message.
