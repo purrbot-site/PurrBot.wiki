@@ -1,141 +1,102 @@
-This is a list of all available welcome images.  
-Those images are generated and provided with the [PurrBotAPI](https://github.com/Andre601/PurrBotAPI).
+\*Purr* allows you to set a welcome-channel where she greets joining users with a message and an image.  
+A tutorial on how to set this up can be found [[here|Welcome Channel]].
 
-## Colors
-Made by Andre_601#0601
+This page here lists all available icons and backgrounds that can be used.  
+If you have suggestions for new backgrounds or icons, feel free to join our [Discord](https://purrbot.site/discord) and suggest it there.
 
-* [[color_black|Welcome Images#color_black]]
-* [[color_blue|Welcome Images#color_blue]]
-* [[color_green|Welcome Images#color_green]]
-* [[color_red|Welcome Images#color_red]]
-* [[color_white|Welcome Images#color_white]]
+## Credit
+\*Purr* uses the API from BlazeDev (https://blazedev.me), the creator of bots like Waifu and Minecraft.
 
-## Gradients
-Made by aBooDyy#9543
+## Background
+The background is across the entire image and behind the avatar, text and icon.
 
-* [[gradient|Welcome Images#gradient]]
-* [[gradient_blue|Welcome Images#gradient_blue]]
-* [[gradient_dark_red|Welcome Images#gradient_dark_red]]
-* [[gradient_green|Welcome Images#gradient_green]]
-* [[gradient_red|Welcome Images#gradient_red]]
+### Colors
+Simple one color-backgrounds.
 
-## Nekos
-Made by Andre_601#0601
+#### color_black
+The color black. (`#000000`)  
+![image](https://purrbot.site/images/background/color_black.png)
 
-* [[neko_cat|Welcome Images#neko_cat]]
-* [[neko_hug|Welcome Images#neko_hug]]
-* [[neko_smiling|Welcome Images#neko_smiling]]
-* [[purr|Welcome Images#purr]]
+#### color_blue
+The color blue. (`#2980B9`)  
+![image](https://purrbot.site/images/background/color_blue.png)
 
-## Wood
-Made by DasBrin#0001
+#### color_green
+The color green. (`#27AE60`)  
+![image](https://purrbot.site/images/background/color_green.png)
 
-* [[wood|Welcome Images#wood]]
-* [[wood_bright|Welcome Images#wood_bright]]
-* [[wood_dark|Welcome Images#wood_dark]]
-* [[wood_grey|Welcome Images#wood_grey]]
+#### color_grey
+The color grey. (`#959595`)  
+![image](https://purrbot.site/images/background/color_grey.png)
 
-## Random
-The `random` option will choose one of the other images randomly for every new player joining.
+#### color_red
+The color red. (`#C0392B`)  
+![image](https://purrbot.site/images/background/color_red.png)
 
-----
-# Colors
-
-## color_black
-The hex-color `#000000`
-
-![](https://i.imgur.com/G6QXv8il.png)
-
-## color_blue
-The hex-color `#2980b9`
-
-![](https://i.imgur.com/D2eIncgl.png)
-
-## color_green
-The hex-color `#27ae60`
-
-![](https://i.imgur.com/tQ35FK3l.png)
-
-## color_red
-The hex-color `#c0392b`
-
-![](https://i.imgur.com/m9G9Rbfl.png)
-
-## color_white
-The hex-color `#ffffff`
-
-![](https://i.imgur.com/hOb1umMl.png)
+#### color_white
+The color white. (`#FFFFFF`)  
+*This image is hard to see on this background.*  
+![image](https://purrbot.site/images/background/color_white.png)
 
 ----
-# Gradients
+### Gradients
+Some nice gradients
 
-## gradient
-A simple, blue-ish gradient
+#### gradient
+A slightly blue-ish gradient.  
+![image](https://purrbot.site/images/background/gradient.png)
 
-![](https://i.imgur.com/JanBv8Zl.png)
+#### gradient_blue
+A dark-blue gradient.  
+![image](https://purrbot.site/images/background/gradient_blue.png)
 
-## gradient_blue
-A more blue-colored gradient
+#### gradient_dark_red
+A dark-red gradient.  
+![image](https://purrbot.site/images/background/gradient_dark_red.png)
 
-![](https://i.imgur.com/gUBSd0nl.png)
+#### gradient_green
+A dark_green gradient.  
+![image](https://purrbot.site/images/background/gradient_green.png)
 
-## gradient_dark_red
-A gradient in dark red
+#### gradient_orange
+A orange gradient.  
+![image](https://purrbot.site/images/background/gradient_orange.png)
 
-![](https://i.imgur.com/Dk03zKXl.png)
+#### gradient_red
+A red gradient (bright red).  
+![image](https://purrbot.site/images/background/gradient_red.png)
 
-## gradient_green
-A green gradient
+### Other
+Other available options.
 
-![](https://i.imgur.com/YkAY7pnl.png)
-
-## gradient_red
-A (light) red gradient
-
-![](https://i.imgur.com/LdipRqil.png)
-
-----
-# Nekos
-
-## neko_cat
-A neko and a cat, looking at each other OwO
-
-![](https://i.imgur.com/6EzA8jVl.png)
-
-## neko_hug
-A neko hugging someone >w<
-
-![](https://i.imgur.com/iwWn3jZl.png)
-
-## neko_smiling
-A smiling neko UwU
-
-![](https://i.imgur.com/W27Ahahl.png)
-
-## purr
-The bot itself
-
-![](https://i.imgur.com/MqfrzZal.png)
+#### random
+The option `random` picks one of the above backgrounds randomly for each new image.
 
 ----
-# Wood
+## Icons
+Icons can be seen on the right side of the image.
 
-## wood
-Some wood
+### Nekos
+Neko related icons.
 
-![](https://i.imgur.com/R6HpXLil.png)
+#### neko_hug
+Shows a neko hugging a human UwU  
+![image](https://purrbot.site/images/icon/neko_hug.png)
 
-## wood_bright
-Some more bright wood
+#### neko_smile
+A smiling neko :3  
+![image](https://purrbot.site/images/icon/neko_smile.png)
 
-![](https://i.imgur.com/5hcOu7jl.png)
+#### purr
+\*Purr* herself. >w\<  
+![image](https://purrbot.site/images/icon/purr.png)
 
-## wood_dark
-Some darker wood (Not that much darker tho)
+#### snuggle
+\*Purr*'s younger sister \*Snuggle*. OwO  
+![image](https://purrbot.site/images/icon/snuggle.png)
 
-![](https://i.imgur.com/fhOBVrpl.png)
+### Other
+Other available options.
 
-## wood_grey
-Grey wood
-
-![](https://i.imgur.com/2C09rIil.png)
+#### random
+The option `random` picks one of the above icons randomly for each new image.
