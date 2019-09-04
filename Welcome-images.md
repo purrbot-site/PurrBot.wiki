@@ -67,6 +67,7 @@ A orange gradient.
 A red gradient (bright red).  
 ![image](https://purrbot.site/images/background/gradient_red.png)
 
+----
 ### Other
 Other available options.
 
@@ -96,6 +97,7 @@ A smiling neko :3
 \*Purr*'s younger sister \*Snuggle*. OwO  
 ![image](https://purrbot.site/images/icon/snuggle.png)
 
+----
 ### Other
 Other available options.
 
