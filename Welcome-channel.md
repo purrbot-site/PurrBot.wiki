@@ -15,27 +15,36 @@ If you have changed your prefix, use the one that you set instead.
 You first have to set a channel, before you can greet people.  
 To do that, run `.welcome channel set #channel` where `#channel` is the channel you want to use for greeting people.
 
-You can reset this any time by using `.welcome channel reset`
+Reset this using `.welcome channel reset`
 
-## Step 2: Set an image
+## Step 2: Set a background
 > **Required step?** No  
-> **Default**: [[Purr|Welcome Images#purr]]
+> **Default**: [[color_white|Welcome Images#color_white]]
 
-You can change the image that is shown with one of the images in [[this list|Welcome images]].  
-Just use `.welcome image set <image>` (replace `<image>` with the name of the image.)
+Set a background that will be used on the image.  
+The syntax is `.welcome bg set <background>` where `<background>` is one of the [[available backgrounds|Welcome Images#backgrounds]].
 
-You can reset it with `.welcome image reset`
+Reset this using `.welcome bg reset`
 
-## Step 3: Set a text colour
+## Step 3: Set an icon
+> **Required step?** No  
+> **Default**: [[purr|Welcome Images#purr]]
+
+You can set an icon, which is shown on the right side of the image.  
+Use `.welcome icon set <icon>` where `<icon>` is one of the [[available icons|Welcome Images#icons]].
+
+Reset this using `.welcome icon reset`
+
+## Step 4: Set a text color
 > **Required step?** No  
 > **Default**: `hex:000000`
 
-Perhaps you want to use an image where the text isn't really visible or you just want to have your own colour.  
-To change the text colour run `.welcome color set <color>`. `<color>` has to either be `rgb:r,g,b` or `hex:rrggbb`
+The default font color isn't visible on all backgrounds. For that can you change it with `.welcome color set <color>`.  
+`<color>` has to be either `hex:rrggbb` or `rgb:r,g,b`.
 
-You can reset the colour back to `hex:000000` with `.welcome color reset`
+Reset this using `.welcome color reset`
 
-## Step 4: Set a message
+## Step 5: Set a message
 > **Required step?** No  
 > **Default**: `Welcome {mention}!`
 
@@ -47,10 +56,11 @@ You can also use placeholders:
 - `{mention}` The joined user as a mention
 - `{name}` The name of the joined user
 
+Reset this using `.welcome msg reset`
+
 ## Final Step: Testing
 > **Required step?** No  
 > **Default**: `Uses saved values`
 
-You can test combinations of text colour and images at any time with the test argument.  
-Just running `.welcome test` generates an image with the saved values and no message.  
-The entire syntax is `.welcome test [image] [color] [text]` and each argument is optional. However, if you want to use a later argument (for example `[color]`) then you have to provide the previous argument(s) (`[image]`).
+You can see the current image by just using `.welcome` without any arguments.  
+The image will be shown at the bottom of the embed.
