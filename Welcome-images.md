@@ -7,7 +7,8 @@ If you have suggestions for new backgrounds or icons, feel free to join our [Dis
 ## Credit
 \*Purr* uses the API from BlazeDev (https://blazedev.me), the creator of bots like Waifu and Minecraft.
 
-## Background
+----
+## Backgrounds
 The background is across the entire image and behind the avatar, text and icon.
 
 ### Colors
