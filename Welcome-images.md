@@ -98,6 +98,26 @@ A smiling neko :3
 ![image](https://purrbot.site/images/icon/snuggle.png)
 
 ----
+### Sewayaki Kitsune no Senko-san
+Characters from the anime "Sewayaki Kitsune no Senko-san"
+
+#### Senko
+The main female character of the anime.  
+![image](https://purrbot.site/images/icon/senko.png)
+
+#### Shiro
+The second female character of the anime.  
+![image](https://purrbot.site/images/icon/shiro.png)
+
+----
+### Spice & Wolf
+Characters from the anime "Spice & Wolf".
+
+#### holo
+The main character holo.  
+![image](https://purrbot.site/images/icon/holo.png)
+
+----
 ### Other
 Other available options.
 
