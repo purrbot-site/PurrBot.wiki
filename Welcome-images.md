@@ -83,7 +83,6 @@ Neko related icons.
 
 #### neko_hug
 Shows a neko hugging a human UwU  
-![image](https://purrbot.site/images/icon/neko_hug.png)
 
 #### neko_smile
 A smiling neko :3  
