@@ -9,6 +9,8 @@
 * [[Selfhosting]]
 * [[Credits]]
 * [[Welcome Images]]
+  * [[Backgrounds|Welcome Images#backgrounds]]
+  * [[Icons|Welcome Images#icons]]
 * [[FAQ]]
 
 
