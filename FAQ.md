@@ -8,7 +8,8 @@ Please read it carefully to prevent issues. If you can't find an answer to your 
 > ### What are the default settings of the Bot?
 
 The bot has `.` as default prefix and the following default welcome settings:
-* `purr` as image
+* `color_white` as a background
+* `purr` as icon
 * `hex:000000` as text colour
 * `Welcome {mention}!` as message.
 
