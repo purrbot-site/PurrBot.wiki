@@ -12,7 +12,6 @@ Additional permissions are mentioned under `Bot requires:`
 ### [Fun](#category-fun)
 * [Cuddle](#cuddle)
 * [Fakegit](#fakegit)
-* [Gecg](#gecg)
 * [Hug](#hug)
 * [Kiss](#kiss)
 * [Kitsune](#kitsune)
@@ -236,30 +235,32 @@ Lets you change or reset the bots prefix for your guild. (Default one is `.`)
 > **Aliases**: `None`
 > 
 > **Arguments**:
+> * `[bg set <background>]`
+> * `[bg reset]`
 > * `[channel set <#channel>]`
 > * `[channel reset]`
 > * `[color set <color>]`
 > * `[color reset]`
-> * `[image set <image>]`
-> * `[image reset]`
+> * `[icon set <icon>]`
+> * `[icon reset]`
 > * `[msg set <message>]`
 > * `[msg reset]`
-> * `[test [image] [color] [msg]]`
 
 Lets you set different parts of Purr's welcome-feature.  
 Providing no arguments will show what the current settings are.
 
 **About the arguments**:
+* `[bg set <background>]`: Sets the background of the image.
+* `[bg reset]`: Resets the background.
 * `[channel set <#channel>]`: Sets the channel where welcome messages are posted to the mentioned one.
 * `[channel reset]`: Resets the channel, effectively disabling the welcome feature.
 * `[color set <color>]`: Sets the text color of the text in the image.  
 Color can either be `rgb:` with rgb values (`rgb:255,0,0`) or `hex:` with hexadecimal values (`hex:ff0000`)
 * `[color reset]`: Resets the color.
-* `[image set <image>]`: Changes the image to the provided one. Go to [[Welcome images]] for a list.
-* `[image reset]`: Resets the image back to the default one ([[Purr|Welcome-images#purr]])
+* `[icon set <icon>]`: Changes the icon to the provided one. Go to [[Welcome images]] for a list.
+* `[icon reset]`: Resets the icon back to the default one ([[Purr|Welcome-images#purr]])
 * `[msg set <message>]`: Sets the message to the provided one. The message is shown with the image and you can use placeholders (See below).
 * `[msg reset]`: Resets the message back to the normal `Welcome {mention}!`
-* `[test [image] [color] [msg]]`: Creates an test-image with a optional image, text color and message.
 
 **Placeholders** (Usable in the `msg set <message>` argument):
 * `{count}`: The current member-count of the guild.
