@@ -12,6 +12,7 @@ Additional permissions are mentioned under `Bot requires:`
 ### [Fun](#category-fun)
 * [Cuddle](#cuddle)
 * [Fakegit](#fakegit)
+* [Holo](#holo)
 * [Hug](#hug)
 * [Kiss](#kiss)
 * [Kitsune](#kitsune)
@@ -78,6 +79,18 @@ Creates a webhook (if the bot has `Manage webhook` permission) or an embed, that
 Use `--clear` to clear the webhook(s) that are used in the current channel. The Bot will delete any webhook with the name "PurrBot-Fakegit".
 
 ----
+### Holo
+> **Permission**: `None`  
+> **Bot requires**: `None`
+> 
+> **Aliases**:
+> * `spiceandwolf`  
+> 
+> **Arguments**: `None`
+
+Gives an image of Holo from the manga and anime "Spice & Wolf". ([Example](https://cdn.nekos.life/holo/holo_010.jpg))
+
+----
 ### Hug
 > **Permission**: `None`  
 > **Bot requires**: `None`  
@@ -112,7 +125,7 @@ Lets you kiss one or multiple mentioned user.
 > **Aliases**:
 > * `Foxgirl`  
 > 
-> **Arguments**: `none`
+> **Arguments**: `None`
 
 Gives an image of a kitsune (fox girl). ([Example](https://cdn.nekos.life/fox_girl/kitsune_055.jpg))
 
