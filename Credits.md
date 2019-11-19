@@ -1,7 +1,7 @@
 \*Purr* uses all kinds of libraries and utilities to provide the functionality it has for you.  
-(Almost) all libraries are open source.
+All libraries are open source.
 
-# Used Libraries and utilities 
+## Used Libraries and utilities 
 
 [JDA]: https://github.com/DV8FromTheWorld/JDA
 [DV8FromTheWorld]: https://github.com/DV8FromTheWorld
