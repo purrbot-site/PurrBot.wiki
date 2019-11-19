@@ -1,13 +1,13 @@
-[PurrBot#main (L76-L80)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/com/andre601/purrbot/core/PurrBot.java#L76-L80
-[PurrBot#main (L88-L113)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/com/andre601/purrbot/core/PurrBot.java#L88-L113
-[MessageUtil#updateData (L304-L322)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/com/andre601/purrbot/util/messagehandling/MessageUtil.java#L304-L322
+[PurrBot#setup (L158-L269)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L158-L269
+[PurrBot#startUpdates (L272-L288)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L272-L288
+[PurrBot#startUpdate (L439-L454)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L439-L454
 [MIT-License]: https://github.com/Andre601/PurrBot/blob/master/LICENSE
 
 [RethinkDB]: https://rethinkdb.com
 
-[IDs.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/com/andre601/purrbot/util/constants/IDs.java
-[Emotes.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/com/andre601/purrbot/util/constants/Emotes.java
-[Roles.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/com/andre601/purrbot/util/constants/Roles.java
+[IDs.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/util/constants/IDs.java
+[Emotes.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/util/constants/Emotes.java
+[Roles.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/util/constants/Roles.java
 
 [discordbots.org]: https://discordbots.org
 [discord.bots.gg]: https://discord.bots.gg
@@ -33,9 +33,9 @@ You can't just fork the repo, compile the code and run the bot. This will most l
 In order to use the bot, you have to remove (or comment out) certain section of the bot, to prevent errors to happen.
 Those parts can be found at those locations:
 
-- [PurrBot#main (L76-L80)]
-- [PurrBot#main (L88-L113)]
-- [MessageUtil#updateData (L304-L322)]
+- [PurrBot#setup (L158-L269)]
+- [PurrBot#startUpdates (L272-L288)]
+- [PurrBot#startUpdate (L439-L454)]
 
 This should pretty much prevent any kind of errors.
 
