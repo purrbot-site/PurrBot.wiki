@@ -19,16 +19,23 @@ The bot has `.` as default prefix and the following default welcome settings:
 When \*Purr* leaves your Discord right after being invited, make sure to have DMs open because it will send a DM with the reason.  
 The bot will leave with one of the following reasons:
 
-> #### `[Auto Leave] Your Discord is blacklisted! Join our Discord for the reason.`
+> ```
+> [Auto Leave] Your Discord is blacklisted! Join our Discord for the reason.
+> ```
 
 Your Discord got blacklisted by me (The Bot owner) for a specific reason.  
-In most cases is the Discord blacklisted for being against ToS or law.  
+In most cases is the Discord blacklisted for being against Discord's ToS or against law (encouraging, promoting or supporting illegal activities).  
+A primary example would be `x invites = reward` Discords which are against Discord's rules.  
 You can always join the [Discord] to get the actual reason for the blacklisting.
 
-> #### `[Auto Leave] Your Discord has more bots than users.`
+> ```
+> [Auto Leave] Your Discord has more bots than users.
+>              Please reduce the amounts of bots you have
+>              or invite more members.
+> ```
 
-\*Purr* would auto-leave any Discord where you have more bots than users.  
-To solve this, either invite more users to the Discord or remove bots.
+This reason pretty much explains itself. \*Purr* leaves Discords, which have more bots than users.  
+The easiest ways to fix this are mentioned in the reason.
 
 ----
 > ### How do I use the welcome option?
@@ -36,9 +43,10 @@ To solve this, either invite more users to the Discord or remove bots.
 See [[This page|Welcome channel]] for a tutorial.
 
 ----
-> ### The bot posted a questionable image depicting Lolis or similar
+> ### From where are the images?
 
-Note that all provided images (with exceptions of images for [[.lick|Commands#lick]]) are provided through the [nekos.life API][nekos.life].  
-I'm in not the owner of the API, not have access to it in any way to change and remove images for it. I'm only a user of the API and therefore not responsible for the provided content by said API.
+We use our own API to provide own images.  
+The reason behind this is to have more control over what is being shown.
 
-If you encounter an image that is considered against Discord ToS (i.e. depicting nsfw Lolis) report it to the owner of the nekos.life API and not me, by joining their discord.
+We try our best to not depict any inappropriate images (e.g. NSFW lolis) but cannot guarantee this.  
+If you encounter an image that could be seen against Discord's ToS and/or Community Guidelines, report it to us in our [Discord], or through e-mail at support@purrbot.site (Please provide the full image link in both cases).
