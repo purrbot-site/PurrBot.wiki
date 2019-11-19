@@ -5,8 +5,6 @@
 
 [JDA]: https://github.com/DV8FromTheWorld/JDA
 [DV8FromTheWorld]: https://github.com/DV8FromTheWorld
-[Nekos.life]: https://nekos.life
-[IamTails]: https://github.com/IamTails
 [RethinkDB]: https://github.com/rethinkdb/rethinkdb
 [Rethink]: https://github.com/rethinkdb
 [DBL-Java-library]: https://github.com/DiscordBotList/DBL-Java-Library
@@ -23,7 +21,6 @@
 | Name               | Author               | License              | Used for                                    |  
 | ------------------ | -------------------- | -------------------- | ------------------------------------------- |  
 | [JDA]              | [DV8FromTheWorld]    | Apache 2.0           | Main Discord-API for java                   |
-| [Nekos.life]       | [IamTails]           | GPL                  | API for providing images                    |
 | [RethinkDB]        | [RethinkDB][Rethink] | Apache 2.0           | JSON-based database-driver                  |
 | [DBL-Java-library] | [DiscordBotList]     | Apache 2.0           | API for posting stats on discordbots.org    |
 | [Gson]             | [Google]             | Apache 2.0           | API for simple JSON-usage.                  |
