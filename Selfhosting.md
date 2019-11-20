@@ -46,17 +46,22 @@ The config.json has a lot of different settings in it.
 By default does the config look like this:  
 > ```json
 > {
->   "token": "TOKEN",
->   "id": "ID",
->   "webhook": "webhookURL",
->   "vote-webhook": "vote-Webhook URL",
-> 
+>   "bot-token": "TOKEN",
+>   
+>   "guild-webhook": "guild-webhook_url",
+>   "log-webhook": "log-webhook_url",
+>   "vote-webhook": "vote-webhook_url",
+>   
+>   "blaze-token": "blaze-token",
+>   
 >   "dbl-token": "dbl-token",
 >   "dbgg-token": "dbgg-token",
 >   "lbots-token": "lbots-token",
-> 
+>   "botlist-token": "botlist-token",
+>   "debl-token": "debl-token",
+>   
 >   "beta": "false",
-> 
+>   
 >   "db-ip": "127.0.0.1",
 >   "db-name": "DatabaseName",
 >   "db-guildTable": "GuildTable",
@@ -64,20 +69,122 @@ By default does the config look like this:
 > }
 > ```
 Not all settings are required to be filled out, in order to let the bot work properly.  
-If you followed the steps from the [[changes to code|Selfhosting#changes-to-code]] section, you can ignore the following options:
-- `vote-webhook`: Used for showing a vote-image through a webhook
-- `dbl-token`: Used for the API-token of [discordbots.org]
-- `dbgg-token`: Used for the API-token of [discord.bots.gg]
-- `lbots-token`: Used for the API-token of [lbots.org]
+When you followed the steps in the [changes to code](#changes-to-code) section, will you only need to set the following values:
 
-The other options should be filled out, to prevent any errors, that could happen.  
-`token` requires the token of your Bot. **Do not share and/or show your bots token in public!**  
-`id` needs the ID of your bot.  
-`webhook` requires a Discord webhook-url. The webhook is used to log guild joins and leaves of the bot.  
-`db-ip` needs to be the IP of your RethinkDB database (should be localhost/127.0.0.1 by default).  
-`db-name` is the name of your database, that contains the tables.  
-`db-guildTable` will be the name of the table that saves guild settings.  
-`db-memberTable` is for saving XP and level of members (This is used for the main guild defined in the [IDs.java])
+| Option:          | Value required:                                                      |
+| ---------------- | -------------------------------------------------------------------- |
+| `bot-token`      | Valid Bot-token of your Bot-application to login.                    |
+| `guild-webhook`  | A URL to a Discord webhook for logging joins and leaves of the bot.  |
+| `log-webhook`    | A URL to a Discord webhook for logging dis/reconnects of the bot.    |
+| `blaze-token`    | Valid Authentication-token for the image-API of BlazeDev (Builderb). |
+| `db-ip`          | Domain/IP of the RethinkDB server.                                   |
+| `db-name`        | Name of the database you created.                                    |
+| `db-guildTable`  | Name of the table you created to store guild settings.               |
+| `db-memberTable` | Name of the table you created to store member information.           |
+
+### random.json
+If you want to personalize certain messages, can you edit the random.json to your liking.  
+The default file looks like this:  
+> ```json
+> {
+>   "accept_fuck_msg": [
+>     "Which bedroom %s?",
+>     "\\*moves with her hand over %s's body* Lets get some privacy sweetie. 😘"
+>   ],
+>   "blacklist": [
+>     "578951136288178216",
+>     "591723340130156545",
+>     "525029165192183808",
+>     "610874380112625735"
+>   ],
+>   "deny_fuck_msg": [
+>     "I'm sorry %s, but I can't right now...",
+>     "Can you wait a lil more %s? I don't have time right now.",
+>     "\\*gives a kiss* I can't %s. Sorry."
+>   ],
+>   "kiss_img": [
+>     "https://purrbot.site/images/kiss/kiss_001.jpeg",
+>     "https://purrbot.site/images/kiss/kiss_002.jpg",
+>     "https://purrbot.site/images/kiss/kiss_003.gif",
+>     "https://purrbot.site/images/kiss/kiss_004.gif",
+>     "https://purrbot.site/images/kiss/kiss_005.gif",
+>     "https://purrbot.site/images/kiss/kiss_006.gif",
+>     "https://purrbot.site/images/kiss/kiss_007.gif",
+>     "https://purrbot.site/images/kiss/kiss_008.gif",
+>     "https://purrbot.site/images/kiss/kiss_009.gif",
+>     "https://purrbot.site/images/kiss/kiss_010.gif",
+>     "https://purrbot.site/images/kiss/kiss_011.gif",
+>     "https://purrbot.site/images/kiss/kiss_012.gif",
+>     "https://purrbot.site/images/kiss/kiss_013.gif"
+>   ],
+>   "no_nsfw_msg": [
+>     "Please be a naughty person in a NSFW channel %s.",
+>     "Nonono! You be a nice guy and go to a NSFW channel with that %s!",
+>     "Is it me or does this channel not have a NSFW-label %s?",
+>     "Nice try. But you can only use those commands in NSFW channels %s.",
+>     "Please be dirty in a NSFW channel %s.",
+>     "Trust me %s, it's much more fun to use those in a NSFW channel. :3",
+>     "What are you trying to do? Keep your naughtyness in a NSFW channel %s!",
+>     "Those naughty things can only be seen and used in NSFW channels %s.",
+>     "Error: NoNSFWChannelFoundException (Not actually an error, but I guess you get the hint %s)."
+>   ],
+>   "shutdown_img": [
+>     "https://purrbot.site/images/shutdown/shutdown_001.png",
+>     "https://purrbot.site/images/shutdown/shutdown_002.jpg",
+>     "https://purrbot.site/images/shutdown/shutdown_003.jpeg",
+>     "https://purrbot.site/images/shutdown/shutdown_004.png",
+>     "https://purrbot.site/images/shutdown/shutdown_005.jpg",
+>     "https://purrbot.site/images/shutdown/shutdown_006.jpg",
+>     "https://purrbot.site/images/shutdown/shutdown_007.png",
+>     "https://purrbot.site/images/shutdown/shutdown_008.jpg",
+>     "https://purrbot.site/images/shutdown/shutdown_009.jpeg",
+>     "https://purrbot.site/images/shutdown/shutdown_010.jpeg",
+>     "https://purrbot.site/images/shutdown/shutdown_011.jpeg",
+>     "https://purrbot.site/images/shutdown/shutdown_012.gif",
+>     "https://purrbot.site/images/shutdown/shutdown_013.gif",
+>     "https://purrbot.site/images/shutdown/shutdown_014.gif",
+>     "https://purrbot.site/images/shutdown/shutdown_015.gif"
+>   ],
+>   "shutdown_msg": [
+>     "Time for a nap UwU",
+>     "Bye bye!",
+>     "I feel so tired...",
+>     "\\*yawns* I go and take a nap now.",
+>     "See you later. :3"
+>   ],
+>   "startup_msg": [
+>     "Loading cute nekos...",
+>     "Slowly waking up.",
+>     "Give Andre_601 headaches",
+>     "[Placeholder_text]",
+>     "Breaking stuff... again",
+>     "Hey look! I'm a startup message!",
+>     "Connecting to da interwebz"
+>   ],
+>   "welcome_bg": [
+>     "color_black",
+>     "color_blue",
+>     "color_green",
+>     "color_grey",
+>     "color_red",
+>     "color_white",
+>     "gradient",
+>     "gradient_blue",
+>     "gradient_dark_red",
+>     "gradient_green",
+>     "gradient_orange",
+>     "gradient_red"
+>   ],
+>   "welcome_icon": [
+>     "neko_hug",
+>     "neko_smile",
+>     "purr",
+>     "snuggle",
+>     "senko",
+>     "shiro",
+>     "holo"
+>   ]
+> }
 
 ## Final words and information
 With this things done, you should be able to host and run the bot on your own.  
