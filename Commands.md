@@ -136,10 +136,9 @@ Lets you lick one or multiple mentioned user.
 > 
 > **Arguments**:
 > * `[--gif]`
-> * `[--slide]`
 
 Gives an image of a Neko (catgirl). ([Example](https://cdn.nekos.life/neko/neko235.jpg))  
-`[--gif]` returns a gif of a Neko and `[--slide]` creates a slideshow with 20 images (both arguments can be combined).
+`[--gif]` returns a gif of a Neko.
 
 ----
 ### Pat
@@ -441,12 +440,11 @@ Gives an image/gif of two girls having fun with each other, or with themselves.
 > 
 > **Arguments**:
 > * `[--gif]`
-> * `[--slide]`
 
 **This command can only be run in NSFW-labeled channels!**
 
 Gives an image of a lewd Neko.  
-Use `--gif` to get a gif and `--slide` to create a slideshow with 20 images (Both arguments can be combined).
+`--gif` returns a gif of a lewd neko.
 
 ----
 ### Yurifuck
