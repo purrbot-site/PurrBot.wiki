@@ -11,7 +11,6 @@ Additional permissions are mentioned under `Bot requires:`
 
 ### [Fun](#category-fun)
 * [Cuddle](#cuddle)
-* [Fakegit](#fakegit)
 * [Holo](#holo)
 * [Hug](#hug)
 * [Kiss](#kiss)
@@ -62,21 +61,6 @@ Additional permissions are mentioned under `Bot requires:`
 > * `<@user ...>`
 
 Lets you cuddle one or multiple mentioned users.
-
-----
-### Fakegit
-> **Permission**: `None`  
-> **Bot requires**:
-> * `Manage webhooks` (optional)  
-> 
-> **Aliases**:
-> * `git`  
-> 
-> **Arguments**:
-> * `[--clear]`
-
-Creates a webhook (if the bot has `Manage webhook` permission) or an embed, that looks like one from GitHub when committing changes.  
-Use `--clear` to clear the webhook(s) that are used in the current channel. The Bot will delete any webhook with the name "PurrBot-Fakegit".
 
 ----
 ### Holo
