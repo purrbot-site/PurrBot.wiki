@@ -1,4 +1,4 @@
-\*Purr* is a simple bot, that utilizes the [Nekos.life-API](https://nekos.life) to provide images of nekos (catgirls), kitsunes (foxgirls) and other stuff for hugging, patting, kissing, etc.
+\*Purr* is a simple bot, which is focused around nekos (catgirls) but also provides other fun commands.
 
 ## Pages
 * [[Main|Home]]
