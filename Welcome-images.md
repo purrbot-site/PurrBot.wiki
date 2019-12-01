@@ -16,28 +16,27 @@ Simple one color-backgrounds.
 
 #### color_black
 The color black. (`#000000`)  
-![image](https://purrbot.site/images/background/color_black.png)
+![image](https://purrbot.site/img/sfw/background/img/color_black.png)
 
 #### color_blue
 The color blue. (`#2980B9`)  
-![image](https://purrbot.site/images/background/color_blue.png)
+![image](https://purrbot.site/img/sfw/background/img/color_blue.png)
 
 #### color_green
 The color green. (`#27AE60`)  
-![image](https://purrbot.site/images/background/color_green.png)
+![image](https://purrbot.site/img/sfw/background/img/color_green.png)
 
 #### color_grey
 The color grey. (`#959595`)  
-![image](https://purrbot.site/images/background/color_grey.png)
+![image](https://purrbot.site/img/sfw/background/img/color_grey.png)
 
 #### color_red
 The color red. (`#C0392B`)  
-![image](https://purrbot.site/images/background/color_red.png)
+![image](https://purrbot.site/img/sfw/background/img/color_red.png)
 
 #### color_white
 The color white. (`#FFFFFF`)  
-*This image is hard to see on this background.*  
-![image](https://purrbot.site/images/background/color_white.png)
+![image](https://purrbot.site/img/sfw/background/img/color_white.png)
 
 ----
 ### Gradients
@@ -45,27 +44,27 @@ Some nice gradients
 
 #### gradient
 A slightly blue-ish gradient.  
-![image](https://purrbot.site/images/background/gradient.png)
+![image](https://purrbot.site/img/sfw/background/img/gradient.png)
 
 #### gradient_blue
 A dark-blue gradient.  
-![image](https://purrbot.site/images/background/gradient_blue.png)
+![image](https://purrbot.site/img/sfw/background/img/gradient_blue.png)
 
 #### gradient_dark_red
 A dark-red gradient.  
-![image](https://purrbot.site/images/background/gradient_dark_red.png)
+![image](https://purrbot.site/img/sfw/background/img/gradient_dark_red.png)
 
 #### gradient_green
 A dark_green gradient.  
-![image](https://purrbot.site/images/background/gradient_green.png)
+![image](https://purrbot.site/img/sfw/background/img/gradient_green.png)
 
 #### gradient_orange
 A orange gradient.  
-![image](https://purrbot.site/images/background/gradient_orange.png)
+![image](https://purrbot.site/img/sfw/background/img/gradient_orange.png)
 
 #### gradient_red
 A red gradient (bright red).  
-![image](https://purrbot.site/images/background/gradient_red.png)
+![image](https://purrbot.site/img/sfw/background/img/gradient_red.png)
 
 ----
 ### Other
@@ -83,19 +82,19 @@ Neko related icons.
 
 #### neko_hug
 Shows a neko hugging a human UwU  
-![image](https://purrbot.site/images/icon/neko_hug.png)
+![image](https://purrbot.site/img/sfw/icon/img/neko_hug.png)
 
 #### neko_smile
 A smiling neko :3  
-![image](https://purrbot.site/images/icon/neko_smile.png)
+![image](https://purrbot.site/img/sfw/icon/img/neko_smile.png)
 
 #### purr
 \*Purr* herself. >w\<  
-![image](https://purrbot.site/images/icon/purr.png)
+![image](https://purrbot.site/img/sfw/icon/img/purr.png)
 
 #### snuggle
 \*Purr*'s younger sister \*Snuggle*. OwO  
-![image](https://purrbot.site/images/icon/snuggle.png)
+![image](https://purrbot.site/img/sfw/icon/img/snuggle.png)
 
 ----
 ### Sewayaki Kitsune no Senko-san
@@ -103,11 +102,11 @@ Characters from the anime "Sewayaki Kitsune no Senko-san"
 
 #### Senko
 The main female character of the anime.  
-![image](https://purrbot.site/images/icon/senko.png)
+![image](https://purrbot.site/img/sfw/icon/img/senko.png)
 
 #### Shiro
 The second female character of the anime.  
-![image](https://purrbot.site/images/icon/shiro.png)
+![image](https://purrbot.site/img/sfw/icon/img/shiro.png)
 
 ----
 ### Spice & Wolf
@@ -115,7 +114,7 @@ Characters from the anime "Spice & Wolf".
 
 #### holo
 The main character holo.  
-![image](https://purrbot.site/images/icon/holo.png)
+![image](https://purrbot.site/img/sfw/icon/img/holo.png)
 
 ----
 ### Other
