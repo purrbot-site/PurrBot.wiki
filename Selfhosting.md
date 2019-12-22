@@ -1,6 +1,6 @@
-[PurrBot#setup (L158-L269)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L158-L269
-[PurrBot#startUpdates (L272-L288)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L272-L288
-[PurrBot#startUpdate (L439-L454)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L439-L454
+[PurrBot#setup (L158-L214)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L158-L214
+[PurrBot#startUpdates (L218-L230)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L218-L230
+[PurrBot#startUpdate (L384-L399)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L384-L399
 [MIT-License]: https://github.com/Andre601/PurrBot/blob/master/LICENSE
 
 [RethinkDB]: https://rethinkdb.com
@@ -33,9 +33,9 @@ You can't just fork the repo, compile the code and run the bot. This will most l
 In order to use the bot, you have to remove (or comment out) certain section of the bot, to prevent errors to happen.
 Those parts can be found at those locations:
 
-- [PurrBot#setup (L158-L269)]
-- [PurrBot#startUpdates (L272-L288)]
-- [PurrBot#startUpdate (L439-L454)]
+- [PurrBot#setup (L158-L214)]
+- [PurrBot#startUpdates (L218-L230)]
+- [PurrBot#startUpdate (L384-L399)]
 
 This should pretty much prevent any kind of errors.
 
