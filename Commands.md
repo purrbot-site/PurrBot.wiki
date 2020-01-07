@@ -40,8 +40,9 @@ Additional permissions are mentioned under `Bot requires:`
 
 ### [NSFW](#category-nsfw)
 * [Fuck](#fuck)
-* [Solo](#solo)
 * [Lewd](#lewd)
+* [Solo](#solo)
+* [Threesome](#threesome)
 * [Yurifuck](#yurifuck)
 
 ----
@@ -57,8 +58,8 @@ Additional permissions are mentioned under `Bot requires:`
 > * `Snuggles`
 > * `Squeeze`
 > 
-> **Arguments**:
-> * `<@user ...>`
+> **Usage**:
+> * `.Cuddle <@user ...>`
 
 Lets you cuddle one or multiple mentioned users.
 
@@ -70,7 +71,8 @@ Lets you cuddle one or multiple mentioned users.
 > **Aliases**:
 > * `spiceandwolf`  
 > 
-> **Arguments**: `None`
+> **Usage**:
+> * `.Holo`
 
 Gives an image of Holo from the manga and anime "Spice & Wolf". ([Example](https://purrbot.site/img/sfw/holo/img/holo_001.jpg))
 
@@ -82,8 +84,8 @@ Gives an image of Holo from the manga and anime "Spice & Wolf". ([Example](https
 > **Aliases**:
 > * `Hugging`  
 > 
-> **Arguments**:
-> * `<@user ...>`
+> **Usage**:
+> * `.Hug <@user ...>`
 
 Lets you hug one or multiple mentioned user.
 
@@ -96,8 +98,8 @@ Lets you hug one or multiple mentioned user.
 > * `Kissu`
 > * `Love`  
 > 
-> **Arguments**:
-> * `<@user ...>`
+> **Usage**:
+> * `.Kiss <@user ...>`
 
 Lets you kiss one or multiple mentioned user.
 
@@ -109,7 +111,8 @@ Lets you kiss one or multiple mentioned user.
 > **Aliases**:
 > * `Foxgirl`  
 > 
-> **Arguments**: `None`
+> **Usage**:
+> * `.Kitsune`
 
 Gives an image of a kitsune (fox girl). ([Example](https://purrbot.site/img/sfw/kitsune/img/kitsune_001.jpg))
 
@@ -120,8 +123,8 @@ Gives an image of a kitsune (fox girl). ([Example](https://purrbot.site/img/sfw/
 > 
 > **Aliases**: `None`  
 >
-> **Arguments**:
-> * `<@user ...>`
+> **Usage**:
+> * `.Lick <@user ...>`
 
 Lets you lick one or multiple mentioned user.
 
@@ -133,8 +136,9 @@ Lets you lick one or multiple mentioned user.
 > **Aliases**:
 > * `Catgirl`
 > 
-> **Arguments**:
-> * `[--gif]`
+> **Usage**:
+> * `.Neko`
+> * `.Neko [--gif]`
 
 Gives an image of a Neko (catgirl). ([Example](https://purrbot.site/img/sfw/neko/img/neko_001.jpg))  
 `[--gif]` returns a gif of a Neko.
@@ -148,8 +152,8 @@ Gives an image of a Neko (catgirl). ([Example](https://purrbot.site/img/sfw/neko
 > * `Patting`
 > * `Pet`
 > 
-> **Arguments**:
-> * `<@user ...>`
+> **Usage**:
+> * `.Pat <@user ...>`
 
 Lets you pat one or multiple mentioned user.
 
@@ -161,8 +165,8 @@ Lets you pat one or multiple mentioned user.
 > **Aliases**:
 > * `Poking`
 > 
-> **Arguments**:
-> * `<@user ...>`
+> **Usage**:
+> * `.Poke <@user ...>`
 
 Lets you poke one or multiple mentioned user.
 
@@ -175,9 +179,9 @@ Lets you poke one or multiple mentioned user.
 > **Aliases**:
 > * `Shipping`
 > 
-> **Arguments**:
-> * `<@user>`
-> * `[@user]`
+> **Usage**:
+> * `.Ship <@user>`
+> * `.Ship <@user1> [@user2]`
 
 Will make the bot show how likely you match with someone else.  
 You can optionally mention a second user to instead ship those two with each other.
@@ -189,8 +193,8 @@ You can optionally mention a second user to instead ship those two with each oth
 > 
 > **Aliases**: `None`
 > 
-> **Arguments**:
-> * `<@user ...>`
+> **Usage**:
+> * `.Slap <@user ...>`
 
 Lets you slap one or multiple mentioned user.
 
@@ -201,8 +205,8 @@ Lets you slap one or multiple mentioned user.
 > 
 > **Aliases**: `None`
 > 
-> **Arguments**:
-> * `<@user ...>`
+> **Usage**:
+> * `.Tickle <@user ...>`
 
 Lets you tickle one or multiple users.
 
@@ -215,9 +219,9 @@ Lets you tickle one or multiple users.
 > 
 > **Aliases**: `None`
 > 
-> **Arguments**:
-> * `<set <prefix>>`
-> * `<reset>`
+> **Usage**:
+> * `.Prefix <set <prefix>>`
+> * `.Prefix <reset>`
 
 Lets you change or reset the bots prefix for your guild. (Default one is `.`)
 
@@ -229,17 +233,17 @@ Lets you change or reset the bots prefix for your guild. (Default one is `.`)
 > 
 > **Aliases**: `None`
 > 
-> **Arguments**:
-> * `[bg set <background>]`
-> * `[bg reset]`
-> * `[channel set <#channel>]`
-> * `[channel reset]`
-> * `[color set <color>]`
-> * `[color reset]`
-> * `[icon set <icon>]`
-> * `[icon reset]`
-> * `[msg set <message>]`
-> * `[msg reset]`
+> **Usage**:
+> * `.Welcome [bg set <background>]`
+> * `.Welcome [bg reset]`
+> * `.Welcome [channel set <#channel>]`
+> * `.Welcome [channel reset]`
+> * `.Welcome [color set <color>]`
+> * `.Welcome [color reset]`
+> * `.Welcome [icon set <icon>]`
+> * `.Welcome [icon reset]`
+> * `.Welcome [msg set <message>]`
+> * `.Welcome [msg reset]`
 
 Lets you set different parts of Purr's welcome-feature.  
 Providing no arguments will show what the current settings are.
@@ -275,8 +279,8 @@ Color can either be `rgb:` with rgb values (`rgb:255,0,0`) or `hex:` with hexade
 > * `E`
 > 
 > **Arguments**:
-> * `<:emote:>`
-> * `[--search]`
+> * `.Emote <:emote:>`
+> * `.Emote <--search>`
 
 Gives information about a provided emote.  
 If the `--search` argument is used will the bot check the past 100 messages for any emote and return the first one it can find.
@@ -291,7 +295,8 @@ If the `--search` argument is used will the bot check the past 100 messages for 
 > * `Server`
 > * `Serverinfo`
 > 
-> **Arguments**: `None`
+> **Usage**:
+> * `.Guild`
 
 Provides basic information about the guild.
 
@@ -305,8 +310,9 @@ Provides basic information about the guild.
 > * `Command`
 > * `Commands`
 > 
-> **Arguments**:
-> * `[command]`
+> **Usage**:
+> * `.Help`
+> * `.Help [command]`
 
 Lists all available commands, or gives information about one, when specified.
 
@@ -319,8 +325,9 @@ Lists all available commands, or gives information about one, when specified.
 > * `Infos`
 > * `Information`
 > 
-> **Arguments**:
-> * `[--dm]`
+> **Usage**:
+> * `.Info`
+> * `.Info [--dm]`
 
 Provides basic information about the bot.  
 You can use `--dm` to send this info into your DMs.
@@ -333,8 +340,9 @@ You can use `--dm` to send this info into your DMs.
 > **Aliases**:
 > * `Links`
 > 
-> **Arguments**:
-> * `[--dm]`
+> **Usage**:
+> * `.Invite`
+> * `.Invite [--dm]`
 
 Sends you links to invite the bot, or join the support-Discord.  
 Use `--dm` to send the links to your DMs.
@@ -346,7 +354,8 @@ Use `--dm` to send the links to your DMs.
 > 
 > **Aliases**: `None`
 > 
-> **Arguments**: `none`
+> **Usage**:
+> * `.Ping`
 
 Returns the delay of editing the message, the delay to the API and the WebSocket delay in milliseconds.
 
@@ -358,9 +367,9 @@ Returns the delay of editing the message, the delay to the API and the WebSocket
 > 
 > **Aliases**: `None`
 > 
-> **Arguments**:
-> * `<MessageID>`
-> * `[#channel]`
+> **Usage**:
+> * `.Quote <MessageID>`
+> * `.Quote <MessageID> [#channel]`
 
 Quotes a message from a user, using the [PurrBotAPI](https://purrbot.site/api) to generate an image looking like a Discord-message.  
 `<MessageID>` is the ID of the message that should be quoted.  
@@ -378,7 +387,8 @@ The bot won't quote messages from NSFW channels when the channel you're using th
 > * `Statistic`
 > * `Statistics`
 > 
-> **Arguments**: `None`
+> **Usage**:
+> * `.Stats`
 
 Shows statistics of the bot.
 
@@ -392,8 +402,8 @@ Shows statistics of the bot.
 > * `Userinfo`
 > * `Userstats`
 > 
-> **Arguments**:
-> * `[@user]`
+> **Usage**:
+> * `.User [@user]`
 
 Shows information about yourself or a mentioned user.
 
@@ -407,13 +417,29 @@ Shows information about yourself or a mentioned user.
 > **Aliases**:
 > * `Sex`
 > 
-> **Arguments**:
-> * `<@user>`
+> **Usage**:
+> * `.Fuck <@user>`
 
 **This command can only be run in NSFW-labeled channels!**
 
 Askes the mentioned user to have sex with you.  
 The mentioned user can accept or deny the request by clicking on the corresponding reactions of the message.
+
+----
+### Lewd
+> **Permission**: `None`  
+> **Bot requires**: `None`
+> 
+> **Aliases**: `None`
+> 
+> **Usage**:
+> * `.Lewd`
+> * `.Lewd --gif`
+
+**This command can only be run in NSFW-labeled channels!**
+
+Gives an image of a lewd Neko.  
+`--gif` returns a gif of a lewd neko.
 
 ----
 ### Solo
@@ -423,26 +449,32 @@ The mentioned user can accept or deny the request by clicking on the correspondi
 > **Aliases**:
 > * `girl`
 > 
-> **Arguments**: `None`
+> **Usage**:
+> * `.Solo`
 
 **This command can only be run in NSFW-labeled channels!**
 
 Gives a gif of a girl *playing* with herself.
 
 ----
-### Lewd
+### Threesome
 > **Permission**: `None`  
 > **Bot requires**: `None`
-> 
-> **Aliases**: `None`
-> 
-> **Arguments**:
-> * `[--gif]`
+>
+> **Aliases**:
+> * `3some`
+>
+> **Usage**:
+> * `.Threesome <@user1> <@user2>`
+> * `.Threesome <@user1> <@user2> --fff`
+> * `.Threesome <@user1> <@user2> --mmf`
 
 **This command can only be run in NSFW-labeled channels!**
 
-Gives an image of a lewd Neko.  
-`--gif` returns a gif of a lewd neko.
+Similar to [Fuck](#fuck) but allows you to ask two people at once.  
+By default is the gif with 1 male and 2 females but can be changed using the following args:  
+* `--fff` for only females.
+* `--mmf` for 2 males and 1 female
 
 ----
 ### Yurifuck
@@ -455,8 +487,8 @@ Gives an image of a lewd Neko.
 > * `Yurifuck`
 > * `Yurisex`
 > 
-> **Arguments**:
-> * `<@user>`
+> **Usage**:
+> * `.Yurifuck <@user>`
 
 **This command can only be run in NSFW-labeled channels!**
 
