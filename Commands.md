@@ -40,7 +40,7 @@ Additional permissions are mentioned under `Bot requires:`
 
 ### [NSFW](#category-nsfw)
 * [Fuck](#fuck)
-* [Lesbian](#lesbian)
+* [Solo](#solo)
 * [Lewd](#lewd)
 * [Yurifuck](#yurifuck)
 
@@ -417,18 +417,18 @@ Askes the mentioned user to have sex with you.
 The mentioned user can accept or deny the request by clicking on the corresponding reactions of the message.
 
 ----
-### Lesbian
+### Solo
 > **Permission**: `None`  
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Les`
+> * `girl`
 > 
 > **Arguments**: `None`
 
 **This command can only be run in NSFW-labeled channels!**
 
-Gives an image/gif of two girls having fun with each other, or with themselves.
+Gives a gif of a girl *playing* with herself.
 
 ----
 ### Lewd
