@@ -72,7 +72,7 @@ Lets you cuddle one or multiple mentioned users.
 > 
 > **Arguments**: `None`
 
-Gives an image of Holo from the manga and anime "Spice & Wolf". ([Example](https://cdn.nekos.life/holo/holo_010.jpg))
+Gives an image of Holo from the manga and anime "Spice & Wolf". ([Example](https://purrbot.site/img/sfw/holo/img/holo_001.jpg))
 
 ----
 ### Hug
@@ -111,7 +111,7 @@ Lets you kiss one or multiple mentioned user.
 > 
 > **Arguments**: `None`
 
-Gives an image of a kitsune (fox girl). ([Example](https://cdn.nekos.life/fox_girl/kitsune_055.jpg))
+Gives an image of a kitsune (fox girl). ([Example](https://purrbot.site/img/sfw/kitsune/img/kitsune_001.jpg))
 
 ----
 ### Lick
@@ -136,7 +136,7 @@ Lets you lick one or multiple mentioned user.
 > **Arguments**:
 > * `[--gif]`
 
-Gives an image of a Neko (catgirl). ([Example](https://cdn.nekos.life/neko/neko235.jpg))  
+Gives an image of a Neko (catgirl). ([Example](https://purrbot.site/img/sfw/neko/img/neko_001.jpg))  
 `[--gif]` returns a gif of a Neko.
 
 ----
@@ -204,7 +204,7 @@ Lets you slap one or multiple mentioned user.
 > **Arguments**:
 > * `<@user ...>`
 
-Lets you tickle one or multiple user.
+Lets you tickle one or multiple users.
 
 ----
 ## Category: Guild
@@ -362,7 +362,7 @@ Returns the delay of editing the message, the delay to the API and the WebSocket
 > * `<MessageID>`
 > * `[#channel]`
 
-Quotes a message from a user, using the [PurrBotAPI](https://purrbot.site/api/quote) to generate an image looking like a Discord-message.  
+Quotes a message from a user, using the [PurrBotAPI](https://purrbot.site/api) to generate an image looking like a Discord-message.  
 `<MessageID>` is the ID of the message that should be quoted.  
 `[#channel]` is only needed, if the message is in a channel that isn't the same as the one you execute the command in.
 
