@@ -128,8 +128,7 @@ Lets you lick one or multiple mentioned user.
 ----
 ### Neko
 > **Permission**: `None`  
-> **Bot requires**:
-> * `Add reactions` (For the `--slide` argument)  
+> **Bot requires**: `None`
 > 
 > **Aliases**:
 > * `Catgirl`
@@ -433,8 +432,7 @@ Gives a gif of a girl *playing* with herself.
 ----
 ### Lewd
 > **Permission**: `None`  
-> **Bot requires**:
-> * `Add reactions` (For the `-slide` argument)
+> **Bot requires**: `None`
 > 
 > **Aliases**: `None`
 > 
