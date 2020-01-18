@@ -2,48 +2,53 @@
 This page lists all available commands of the bot.  
 The default prefix is `.` but can be changed with the [[prefix-command|Commands#prefix]]
 
-Some important notes:  
-* `Permission:` means normal discord-permissions the executor of the commands needs.  
-* All commands require `Read channel`, `Send Message` and `Embed link` for the bot to work.  
-Additional permissions are mentioned under `Bot requires:`
-* `<argument>` are required and `[argument]` are optional.  
-* `...` in arguments means, that you can have multiple args there.
+> ℹ️ **Important**  
+> - `Permission:` means discord-permissions which the executor of a command requires for the command.
+> - To make the bot work properly are those permissions required.
+>   - `Read Messages`
+>   - `Send Messages`
+>   - `Embed Links`
+>   - `Read Message History`
+> - Additional permissions required for a specific command are listed under `Bot Requires:`
+> - `<argument>` are required and `[argument]` are optional.
+> - If an argument contains `...` does this mean that multiple arguments of the same type can be used.
 
 ### [Fun](#category-fun)
-* [Cuddle](#cuddle)
-* [Holo](#holo)
-* [Hug](#hug)
-* [Kiss](#kiss)
-* [Kitsune](#kitsune)
-* [Lick](#lick)
-* [Neko](#neko)
-* [Pat](#pat)
-* [Poke](#poke)
-* [Ship](#ship)
-* [Slap](#slap)
-* [Tickle](#tickle)
+- [Cuddle](#cuddle)
+- [Holo](#holo)
+- [Hug](#hug)
+- [Kiss](#kiss)
+- [Kitsune](#kitsune)
+- [Lick](#lick)
+- [Neko](#neko)
+- [Pat](#pat)
+- [Poke](#poke)
+- [Ship](#ship)
+- [Slap](#slap)
+- [Tickle](#tickle)
 
 ### [Guild](#category-guild)
-* [Prefix](#prefix)
-* [Welcome](#welcome)
+- [Language](#language)
+- [Prefix](#prefix)
+- [Welcome](#welcome)
 
 ### [Info](#category-info)
-* [Emote](#emote)
-* [Guild](#guild)
-* [Help](#help)
-* [Info](#info)
-* [Invite](#invite)
-* [Ping](#ping)
-* [Quote](#quote)
-* [Stats](#stats)
-* [User](#user)
+- [Emote](#emote)
+- [Guild](#guild)
+- [Help](#help)
+- [Info](#info)
+- [Invite](#invite)
+- [Ping](#ping)
+- [Quote](#quote)
+- [Stats](#stats)
+- [User](#user)
 
 ### [NSFW](#category-nsfw)
-* [Fuck](#fuck)
-* [Lewd](#lewd)
-* [Solo](#solo)
-* [Threesome](#threesome)
-* [Yurifuck](#yurifuck)
+- [Fuck](#fuck)
+- [Lewd](#lewd)
+- [Solo](#solo)
+- [Threesome](#threesome)
+- [Yurifuck](#yurifuck)
 
 ----
 ## Category: Fun
@@ -53,13 +58,13 @@ Additional permissions are mentioned under `Bot requires:`
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Cuddles`
-> * `Snuggle`
-> * `Snuggles`
-> * `Squeeze`
+> - `Cuddles`
+> - `Snuggle`
+> - `Snuggles`
+> - `Squeeze`
 > 
 > **Usage**:
-> * `.Cuddle <@user ...>`
+> - `.Cuddle <@user ...>`
 
 Lets you cuddle one or multiple mentioned users.
 
@@ -69,10 +74,10 @@ Lets you cuddle one or multiple mentioned users.
 > **Bot requires**: `None`
 > 
 > **Aliases**:
-> * `spiceandwolf`  
+> - `spiceandwolf`  
 > 
 > **Usage**:
-> * `.Holo`
+> - `.Holo`
 
 Gives an image of Holo from the manga and anime "Spice & Wolf". ([Example](https://purrbot.site/img/sfw/holo/img/holo_001.jpg))
 
@@ -82,10 +87,10 @@ Gives an image of Holo from the manga and anime "Spice & Wolf". ([Example](https
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Hugging`  
+> - `Hugging`  
 > 
 > **Usage**:
-> * `.Hug <@user ...>`
+> - `.Hug <@user ...>`
 
 Lets you hug one or multiple mentioned user.
 
@@ -95,11 +100,11 @@ Lets you hug one or multiple mentioned user.
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Kissu`
-> * `Love`  
+> - `Kissu`
+> - `Love`  
 > 
 > **Usage**:
-> * `.Kiss <@user ...>`
+> - `.Kiss <@user ...>`
 
 Lets you kiss one or multiple mentioned user.
 
@@ -109,10 +114,10 @@ Lets you kiss one or multiple mentioned user.
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Foxgirl`  
+> - `Foxgirl`  
 > 
 > **Usage**:
-> * `.Kitsune`
+> - `.Kitsune`
 
 Gives an image of a kitsune (fox girl). ([Example](https://purrbot.site/img/sfw/kitsune/img/kitsune_001.jpg))
 
@@ -124,7 +129,7 @@ Gives an image of a kitsune (fox girl). ([Example](https://purrbot.site/img/sfw/
 > **Aliases**: `None`  
 >
 > **Usage**:
-> * `.Lick <@user ...>`
+> - `.Lick <@user ...>`
 
 Lets you lick one or multiple mentioned user.
 
@@ -134,11 +139,11 @@ Lets you lick one or multiple mentioned user.
 > **Bot requires**: `None`
 > 
 > **Aliases**:
-> * `Catgirl`
+> - `Catgirl`
 > 
 > **Usage**:
-> * `.Neko`
-> * `.Neko [--gif]`
+> - `.Neko`
+> - `.Neko [--gif]`
 
 Gives an image of a Neko (catgirl). ([Example](https://purrbot.site/img/sfw/neko/img/neko_001.jpg))  
 `[--gif]` returns a gif of a Neko.
@@ -149,11 +154,11 @@ Gives an image of a Neko (catgirl). ([Example](https://purrbot.site/img/sfw/neko
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Patting`
-> * `Pet`
+> - `Patting`
+> - `Pet`
 > 
 > **Usage**:
-> * `.Pat <@user ...>`
+> - `.Pat <@user ...>`
 
 Lets you pat one or multiple mentioned user.
 
@@ -163,10 +168,10 @@ Lets you pat one or multiple mentioned user.
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Poking`
+> - `Poking`
 > 
 > **Usage**:
-> * `.Poke <@user ...>`
+> - `.Poke <@user ...>`
 
 Lets you poke one or multiple mentioned user.
 
@@ -174,14 +179,14 @@ Lets you poke one or multiple mentioned user.
 ### Ship
 > **Permission**: `None`  
 > **Bot requires**:
-> * `Attach files` (optional for showing a image)  
+> - `Attach files` (optional for showing a image)  
 > 
 > **Aliases**:
-> * `Shipping`
+> - `Shipping`
 > 
 > **Usage**:
-> * `.Ship <@user>`
-> * `.Ship <@user1> [@user2]`
+> - `.Ship <@user>`
+> - `.Ship <@user1> [@user2]`
 
 Will make the bot show how likely you match with someone else.  
 You can optionally mention a second user to instead ship those two with each other.
@@ -194,7 +199,7 @@ You can optionally mention a second user to instead ship those two with each oth
 > **Aliases**: `None`
 > 
 > **Usage**:
-> * `.Slap <@user ...>`
+> - `.Slap <@user ...>`
 
 Lets you slap one or multiple mentioned user.
 
@@ -206,13 +211,28 @@ Lets you slap one or multiple mentioned user.
 > **Aliases**: `None`
 > 
 > **Usage**:
-> * `.Tickle <@user ...>`
+> - `.Tickle <@user ...>`
 
 Lets you tickle one or multiple users.
 
 ----
 ## Category: Guild
 
+### Language
+> **Permission**: `Manage Server`  
+> **Bot requires**: `None`
+>
+> **Aliases**:
+> - `Lang`
+>
+> **Usage**:
+> - `.Lang [set <language>]`
+> - `.Lang [reset]`
+
+Lets you change or reset the current language set in a Discord.  
+Supported are all languages listed [here](https://github.com/purrbot-site/Translations#supported-languages)
+
+----
 ### Prefix
 > **Permission**: `Manage server`  
 > **Bot requires**: `None`  
@@ -220,8 +240,8 @@ Lets you tickle one or multiple users.
 > **Aliases**: `None`
 > 
 > **Usage**:
-> * `.Prefix <set <prefix>>`
-> * `.Prefix <reset>`
+> - `.Prefix <set <prefix>>`
+> - `.Prefix <reset>`
 
 Lets you change or reset the bots prefix for your guild. (Default one is `.`)
 
@@ -229,43 +249,43 @@ Lets you change or reset the bots prefix for your guild. (Default one is `.`)
 ### Welcome
 > **Permission**: `Manage server`  
 > **Bot requires**:
-> * `Attach files` (Used for welcome-images. See [[Welcome images]] for examples)
+> - `Attach files` (Used for welcome-images. See [[Welcome images]] for examples)
 > 
 > **Aliases**: `None`
 > 
 > **Usage**:
-> * `.Welcome [bg set <background>]`
-> * `.Welcome [bg reset]`
-> * `.Welcome [channel set <#channel>]`
-> * `.Welcome [channel reset]`
-> * `.Welcome [color set <color>]`
-> * `.Welcome [color reset]`
-> * `.Welcome [icon set <icon>]`
-> * `.Welcome [icon reset]`
-> * `.Welcome [msg set <message>]`
-> * `.Welcome [msg reset]`
+> - `.Welcome [bg set <background>]`
+> - `.Welcome [bg reset]`
+> - `.Welcome [channel set <#channel>]`
+> - `.Welcome [channel reset]`
+> - `.Welcome [color set <color>]`
+> - `.Welcome [color reset]`
+> - `.Welcome [icon set <icon>]`
+> - `.Welcome [icon reset]`
+> - `.Welcome [msg set <message>]`
+> - `.Welcome [msg reset]`
 
 Lets you set different parts of Purr's welcome-feature.  
 Providing no arguments will show what the current settings are.
 
 **About the arguments**:
-* `[bg set <background>]`: Sets the background of the image.
-* `[bg reset]`: Resets the background.
-* `[channel set <#channel>]`: Sets the channel where welcome messages are posted to the mentioned one.
-* `[channel reset]`: Resets the channel, effectively disabling the welcome feature.
-* `[color set <color>]`: Sets the text color of the text in the image.  
+- `[bg set <background>]`: Sets the background of the image.
+- `[bg reset]`: Resets the background.
+- `[channel set <#channel>]`: Sets the channel where welcome messages are posted to the mentioned one.
+- `[channel reset]`: Resets the channel, effectively disabling the welcome feature.
+- `[color set <color>]`: Sets the text color of the text in the image.  
 Color can either be `rgb:` with rgb values (`rgb:255,0,0`) or `hex:` with hexadecimal values (`hex:ff0000`)
-* `[color reset]`: Resets the color.
-* `[icon set <icon>]`: Changes the icon to the provided one. Go to [[Welcome images]] for a list.
-* `[icon reset]`: Resets the icon back to the default one ([[Purr|Welcome-images#purr]])
-* `[msg set <message>]`: Sets the message to the provided one. The message is shown with the image and you can use placeholders (See below).
-* `[msg reset]`: Resets the message back to the normal `Welcome {mention}!`
+- `[color reset]`: Resets the color.
+- `[icon set <icon>]`: Changes the icon to the provided one. Go to [[Welcome images]] for a list.
+- `[icon reset]`: Resets the icon back to the default one ([[Purr|Welcome-images#purr]])
+- `[msg set <message>]`: Sets the message to the provided one. The message is shown with the image and you can use placeholders (See below).
+- `[msg reset]`: Resets the message back to the normal `Welcome {mention}!`
 
 **Placeholders** (Usable in the `msg set <message>` argument):
-* `{count}`: The current member-count of the guild.
-* `{guild}`: The name of the guild.
-* `{mention}`: The joined user as mention.
-* `{name}`: The name of the joined user.
+- `{count}`: The current member-count of the guild.
+- `{guild}`: The name of the guild.
+- `{mention}`: The joined user as mention.
+- `{name}`: The name of the joined user.
 
 ----
 ## Category: Info
@@ -273,14 +293,14 @@ Color can either be `rgb:` with rgb values (`rgb:255,0,0`) or `hex:` with hexade
 ### Emote
 > **Permission**: `None`  
 > **Bot requires**:
-> * `Read message history` (For the `-search` option)
+> - `Read message history` (For the `-search` option)
 > 
 > **Aliases**:
-> * `E`
+> - `E`
 > 
 > **Arguments**:
-> * `.Emote <:emote:>`
-> * `.Emote <--search>`
+> - `.Emote <:emote:>`
+> - `.Emote <--search>`
 
 Gives information about a provided emote.  
 If the `--search` argument is used will the bot check the past 100 messages for any emote and return the first one it can find.
@@ -291,12 +311,12 @@ If the `--search` argument is used will the bot check the past 100 messages for 
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Guildinfo`
-> * `Server`
-> * `Serverinfo`
+> - `Guildinfo`
+> - `Server`
+> - `Serverinfo`
 > 
 > **Usage**:
-> * `.Guild`
+> - `.Guild`
 
 Provides basic information about the guild.
 
@@ -304,15 +324,15 @@ Provides basic information about the guild.
 ### Help
 > **Permission**: `None`  
 > **Bot requires**:
-> * `Add reactions`  
+> - `Add reactions`  
 > 
 > **Aliases**:
-> * `Command`
-> * `Commands`
+> - `Command`
+> - `Commands`
 > 
 > **Usage**:
-> * `.Help`
-> * `.Help [command]`
+> - `.Help`
+> - `.Help [command]`
 
 Lists all available commands, or gives information about one, when specified.
 
@@ -322,12 +342,12 @@ Lists all available commands, or gives information about one, when specified.
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Infos`
-> * `Information`
+> - `Infos`
+> - `Information`
 > 
 > **Usage**:
-> * `.Info`
-> * `.Info [--dm]`
+> - `.Info`
+> - `.Info [--dm]`
 
 Provides basic information about the bot.  
 You can use `--dm` to send this info into your DMs.
@@ -338,11 +358,11 @@ You can use `--dm` to send this info into your DMs.
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Links`
+> - `Links`
 > 
 > **Usage**:
-> * `.Invite`
-> * `.Invite [--dm]`
+> - `.Invite`
+> - `.Invite [--dm]`
 
 Sends you links to invite the bot, or join the support-Discord.  
 Use `--dm` to send the links to your DMs.
@@ -355,7 +375,7 @@ Use `--dm` to send the links to your DMs.
 > **Aliases**: `None`
 > 
 > **Usage**:
-> * `.Ping`
+> - `.Ping`
 
 Returns the delay of editing the message, the delay to the API and the WebSocket delay in milliseconds.
 
@@ -363,13 +383,13 @@ Returns the delay of editing the message, the delay to the API and the WebSocket
 ### Quote
 > **Permission**: `None`  
 > **Bot requires**:
-> * `See message history` (For your channel and/or the mentioned channel)  
+> - `See message history` (For your channel and/or the mentioned channel)  
 > 
 > **Aliases**: `None`
 > 
 > **Usage**:
-> * `.Quote <MessageID>`
-> * `.Quote <MessageID> [#channel]`
+> - `.Quote <MessageID>`
+> - `.Quote <MessageID> [#channel]`
 
 Quotes a message from a user, using the [PurrBotAPI](https://purrbot.site/api) to generate an image looking like a Discord-message.  
 `<MessageID>` is the ID of the message that should be quoted.  
@@ -383,12 +403,12 @@ The bot won't quote messages from NSFW channels when the channel you're using th
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Stat`
-> * `Statistic`
-> * `Statistics`
+> - `Stat`
+> - `Statistic`
+> - `Statistics`
 > 
 > **Usage**:
-> * `.Stats`
+> - `.Stats`
 
 Shows statistics of the bot.
 
@@ -398,12 +418,12 @@ Shows statistics of the bot.
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Member`
-> * `Userinfo`
-> * `Userstats`
+> - `Member`
+> - `Userinfo`
+> - `Userstats`
 > 
 > **Usage**:
-> * `.User [@user]`
+> - `.User [@user]`
 
 Shows information about yourself or a mentioned user.
 
@@ -415,10 +435,10 @@ Shows information about yourself or a mentioned user.
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Sex`
+> - `Sex`
 > 
 > **Usage**:
-> * `.Fuck <@user>`
+> - `.Fuck <@user>`
 
 **This command can only be run in NSFW-labeled channels!**
 
@@ -433,8 +453,8 @@ The mentioned user can accept or deny the request by clicking on the correspondi
 > **Aliases**: `None`
 > 
 > **Usage**:
-> * `.Lewd`
-> * `.Lewd --gif`
+> - `.Lewd`
+> - `.Lewd --gif`
 
 **This command can only be run in NSFW-labeled channels!**
 
@@ -447,10 +467,10 @@ Gives an image of a lewd Neko.
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `girl`
+> - `girl`
 > 
 > **Usage**:
-> * `.Solo`
+> - `.Solo`
 
 **This command can only be run in NSFW-labeled channels!**
 
@@ -462,19 +482,19 @@ Gives a gif of a girl *playing* with herself.
 > **Bot requires**: `None`
 >
 > **Aliases**:
-> * `3some`
+> - `3some`
 >
 > **Usage**:
-> * `.Threesome <@user1> <@user2>`
-> * `.Threesome <@user1> <@user2> --fff`
-> * `.Threesome <@user1> <@user2> --mmf`
+> - `.Threesome <@user1> <@user2>`
+> - `.Threesome <@user1> <@user2> --fff`
+> - `.Threesome <@user1> <@user2> --mmf`
 
 **This command can only be run in NSFW-labeled channels!**
 
 Similar to [Fuck](#fuck) but allows you to ask two people at once.  
 By default is the gif with 1 male and 2 females but can be changed using the following args:  
-* `--fff` for only females.
-* `--mmf` for 2 males and 1 female
+- `--fff` for only females.
+- `--mmf` for 2 males and 1 female
 
 ----
 ### Yurifuck
@@ -482,13 +502,13 @@ By default is the gif with 1 male and 2 females but can be changed using the fol
 > **Bot requires**: `None`  
 > 
 > **Aliases**:
-> * `Yfuck`
-> * `Ysex`
-> * `Yurifuck`
-> * `Yurisex`
-> 
+> - `Yfuck`
+> - `Ysex`
+> - `Yurifuck`
+> - `Yurisex`
+>
 > **Usage**:
-> * `.Yurifuck <@user>`
+> - `.Yurifuck <@user>`
 
 **This command can only be run in NSFW-labeled channels!**
 
