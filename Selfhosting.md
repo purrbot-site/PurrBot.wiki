@@ -1,6 +1,6 @@
-[PurrBot#setup (L158-L214)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L158-L214
-[PurrBot#startUpdates (L218-L230)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L218-L230
-[PurrBot#startUpdate (L384-L399)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L384-L399
+[PurrBot#setup (L193-L271)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L193-L271
+[PurrBot#startUpdates (L275-L298)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L275-L298
+[PurrBot#startUpdate (L518-L531)]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/PurrBot.java#L518-L531
 [MIT-License]: https://github.com/Andre601/PurrBot/blob/master/LICENSE
 
 [RethinkDB]: https://rethinkdb.com
@@ -8,10 +8,7 @@
 [IDs.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/util/constants/IDs.java
 [Emotes.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/util/constants/Emotes.java
 [Roles.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/util/constants/Roles.java
-
-[discordbots.org]: https://discordbots.org
-[discord.bots.gg]: https://discord.bots.gg
-[lbots.org]: https://lbots.org
+[lang-files]: https://github.com/Andre601/PurrBot/tree/master/src/main/resources/lang
 
 Some of you may want to selfhost the bot on your own VPS/server.  
 This page explains how you can selfhost the bot for yourself.
@@ -33,9 +30,9 @@ You can't just fork the repo, compile the code and run the bot. This will most l
 In order to use the bot, you have to remove (or comment out) certain section of the bot, to prevent errors to happen.
 Those parts can be found at those locations:
 
-- [PurrBot#setup (L158-L214)]
-- [PurrBot#startUpdates (L218-L230)]
-- [PurrBot#startUpdate (L384-L399)]
+- [PurrBot#setup (L193-L271)]
+- [PurrBot#startUpdates (L275-L298)]
+- [PurrBot#startUpdate (L518-L531)]
 
 This should pretty much prevent any kind of errors.
 
@@ -48,41 +45,51 @@ By default does the config look like this:
 > {
 >   "bot-token": "TOKEN",
 >   
->   "guild-webhook": "guild-webhook_url",
->   "log-webhook": "log-webhook_url",
->   "vote-webhook": "vote-webhook_url",
+>   "beta": false,
 >   
->   "blaze-token": "blaze-token",
+>   "webhooks": {
+>     "guild": "guild-webhook-url",
+>     "log": "log-webhook-url",
+>     "vote": "vote-webhook-url"
+>   },
 >   
->   "dbl-token": "dbl-token",
->   "dbgg-token": "dbgg-token",
->   "lbots-token": "lbots-token",
->   "botlist-token": "botlist-token",
->   "debl-token": "debl-token",
->   
->   "beta": "false",
->   
->   "db-ip": "127.0.0.1",
->   "db-name": "DatabaseName",
->   "db-guildTable": "GuildTable",
->   "db-memberTable": "MemberTable"
+>   "tokens": {
+>     "blaze": "blaze-token",
+>     
+>     "top-gg": "top-token",
+>     "discord-bots-gg": "dbgg-token",
+>     "lbots-org": "lbots-token",
+>     "botlist-space": "botlist-token",
+>     "discordextremelist-xyz": "debl-token"
+>   },
+> 
+>
+>   "database": {
+>     "ip": "127.0.0.1",
+>     "name": "DatabaseName",
+>     "guildTable": "GuildTable",
+>     "memberTable": "MemberTable"
+>   }
 > }
 > ```
 Not all settings are required to be filled out, in order to let the bot work properly.  
 When you followed the steps in the [changes to code](#changes-to-code) section, will you only need to set the following values:
 
 | Option:          | Value required:                                                      |
-| ---------------- | -------------------------------------------------------------------- |
-| `bot-token`      | Valid Bot-token of your Bot-application to login.                    |
-| `guild-webhook`  | A URL to a Discord webhook for logging joins and leaves of the bot.  |
-| `log-webhook`    | A URL to a Discord webhook for logging dis/reconnects of the bot.    |
-| `blaze-token`    | Valid Authentication-token for the image-API of BlazeDev (Builderb). |
-| `db-ip`          | Domain/IP of the RethinkDB server.                                   |
-| `db-name`        | Name of the database you created.                                    |
-| `db-guildTable`  | Name of the table you created to store guild settings.               |
-| `db-memberTable` | Name of the table you created to store member information.           |
+| ---------------------- | -------------------------------------------------------------------- |
+| `bot-token`            | Valid Bot-token of your Bot-application to login.                    |
+| `webhooks.guild`       | A URL to a Discord webhook for logging joins and leaves of the bot.  |
+| `webhooks.log`         | A URL to a Discord webhook for logging dis/reconnects of the bot.    |
+| `blaze-token`          | Valid Authentication-token for the image-API of BlazeDev (Builderb). |
+| `database.ip`          | Domain/IP of the RethinkDB server.                                   |
+| `database.name`        | Name of the database you created.                                    |
+| `database.guildTable`  | Name of the table you created to store guild settings.               |
+| `database.memberTable` | Name of the table you created to store member information.           |
 
 ### random.json
+> Most if not all responses have been moved over to the various [lang-files] of the bot.  
+> Edit those if you want to personalize the responses.
+
 If you want to personalize certain messages, can you edit the random.json to your liking.  
 The default file looks like this:  
 > ```json
