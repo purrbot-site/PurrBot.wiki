@@ -5,9 +5,9 @@
 
 [RethinkDB]: https://rethinkdb.com
 
-[IDs.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/util/constants/IDs.java
-[Emotes.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/util/constants/Emotes.java
-[Roles.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/util/constants/Roles.java
+[IDs.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/constants/IDs.java
+[Emotes.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/constants/Emotes.java
+[Roles.java]: https://github.com/Andre601/PurrBot/blob/master/src/main/java/site/purrbot/bot/constants/Roles.java
 [lang-files]: https://github.com/Andre601/PurrBot/tree/master/src/main/resources/lang
 
 Some of you may want to selfhost the bot on your own VPS/server.  
